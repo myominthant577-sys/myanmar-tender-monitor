@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-06T09:29:49.352486+00:00",
+  "updated_at": "2026-12-07T10:33:18.305655+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5912",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5908",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5906",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-06",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5904",
+      "source": "km",
+      "issue_date": "2026-12-07",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5517",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-07",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5673",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-06",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5670",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,31 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၇၊   ၂၀၂၆\nစာမျက်ှာ ၆ မှ\nပထမအချက်မှာ ေပ ဆန်းေမ း၏ မူလရနံ့ှင့် အရသာ \nမပျက်စီးေစမည့် ေြမဆီလ ာအမျိးအစား (ဥပမာ- \nုန်းေြမေစး)ှင့် ေရချိရရှိိုင်မ ေသချာေသာ ေဒသ \nများကိုသာ ေရွးချယ်သတ်မှတ်ရန်ြဖစ်ပါသည်။ ဒုတိယ \nအချက်မှာ အထူးဇုန်အတွင်း အြခားစပါးမျိးများ \nေရာေှာစိုက်ပျိးြခင်း၊ ရိတ်သိမ်းေခ ေလှစက်များမှ \nတစ်ဆင့် မျိးေစ့ေရာပါြခင်းမရှိေစရန်  တင်းကျပ် \nစွာ စည်းကမ်းသတ်မှတ်ထိန်းသိမ်းရန်ြဖစ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-07",
+      "page": 20,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၇၊   ၂၀၂၆\nြမန်မာိုင်ငံတစ်ဝန်းရှိ ေကျာင်းသား ေကျာင်းသူများ အဂ  လိပ်စာအရည်အေသွး တိုးတက်ေကာင်းမွန်ေစရန်ရည်ရွယ်ပီး အဂ  လိပ်စကားေြပာပုံစံများကို ေလ့လာိုင်ရန်အတွက် အပတ်စ် \nေဖာ်ြပေပးလျက်ရှိပါသည်။                                                                                                                                                                                                   ေ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-07",
+      "page": 29,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၇၊  ၂၀၂၆\nကန့်ကွက်ိုင်ပါေကာင်း\nကန့်ကွက်ိုင်ပါေကာင်း\nရန်ကုန်မိ၊ ဒဂုံမိသစ်(ဆိပ်ကမ်း)မိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၈၂)၊ ေြမကွက်အမှတ် (၁၀၄၆)၊ ဧရိယာ \n(၀.၀၅၅) ဧက၊ ေြမအမျိးအစား ှစ် (၆၀) ဂရန်ေြမှင့် ယင်းေြမေပ ရှိ အမှတ်(၁၀၄၆)၊ ေစတနာ(၂)လမ်း၊ ၈၂ - \nရပ်ကွက်၊ ဒဂုံမိသစ် (ဆိပ်ကမ်း) မိနယ်၊ ရန်ကုန်မိဟုေခ တွင်ေသာ ေြမှင့် အကျိးခံစားခွင့်အရပ်ရပ်တိုသည် \nမိေြမစာရင်းတွင် ဦးမျိး"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-07",
       "page": 24,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
       "status": "needs_review",
@@ -77,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
       "status": "needs_review",
@@ -85,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
       "status": "needs_review",
@@ -93,83 +117,43 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ  ၅၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်ခိုင်၊ သန်လျင်မိနယ်၊ မိမေတာင် \nရပ်ကွက်၊ သတိပ  ာန်လမ်းှင့် ေဈးချိလမ်းေထာင့်၊ အကွက်အမှတ်(၁၃)၊ \nြမနီစီပါယ်ေဈးကွက်၊ ဦးပိုင်အမှတ်(၄၉)၊ ဧရိယာ(ဝ.ဝ၇၅) ဧကအကျယ်ရှိ \nေြမမှာ ဂရန်အမ တွဲအမှတ်-RPNO - 145 V/2006-2007 အရ ေဒ ြမသန်း \nအမည်ေပါက် ဂရန်ေြမကွက်ြဖစ်ပါသည်။ ဂရန်အ"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 19,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
+      "source": "gnlm",
+      "issue_date": "2026-12-07",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၄၊  ၂၀၂၆\nအများသိေစရန်ေကညာြခင်း\nအများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ ေြမာက်ဥက လာပမိနယ်၊ (၁)ရပ်ကွက်၊ ခတ ာ \nလမ်း၊ အမှတ်(၈၈)ေြမကွက်ေပ ရှိ (၂)ခန်းတွဲ (၆)ထပ်တိုက် အေဆာက်အဦ၏ \n(၄)လ ာ(ေြခရင်းြခမ်း) အကျယ်အ၀န်း(၂၃x၄၈)ေပရှိ တိုက်ခန်းှင့် ေရ+မီး အပါ \nအဝင် အကျိးခံစားခွင့်အရပ်ရပ်အားလုံးကို ဦးအုန်းလှ[၁၂/မရက(ိုင်)၀၉၆၂၈ဝ]၊ \nေဒ ကည်ကည်လှ [၁၂/ဥကမ(ိုင်)၀၃၇၂၆၀]၊ ေဒ စိမ့်စိမ့်ဦး[၁၂/မရက("
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 23,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၄၊ ၂၀၂၆\nေဆာက်လုပ်ေရးဝန်ကီးဌာန\nေဆာက်လုပ်ေရးဝန်ကီးဌာန\nမိြပှင့်အိမ်ရာဖွံဖိးေရးဦးစီးဌာန\nမိြပှင့်အိမ်ရာဖွံဖိးေရးဦးစီးဌာန\nရန်ကုန်တိုင်းေဒသကီး န်ကားေရးမှးုံး \nရန်ကုန်တိုင်းေဒသကီး န်ကားေရးမှးုံး \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\n၁။  ေဆာက်လုပ်ေရးဝန်ကီးဌာန၊ မိြပှင့်အိမ်ရာဖွံဖိးေရးဦးစီး\nဌာန၊ ရန်ကုန်တိုင်းေဒသကီး  န်ကားေရးမှးုံး၏ ၂၀၂၆-၂၀၂၇"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၄၊  ၂၀၂၆\nပတ်စ်ပိုေပျာက်\nပတ်စ်ပိုေပျာက်\n(ဘ)ဦးေဇာ်ေငွ၏ သမီး \nမေငွဇင်ဦး [၈/အလန(ိုင်) \n၂၂၃၈၀၅] ၏ ိုင်ငံကူးလက်မှတ် \nအမှတ်(MG-558184) ေပျာက် \nဆုံးသွားပါသြဖင့် ေတွရှိပါက \nအေကာင်းကားေပးပါရန်။\nဖုန်း-09-783741751 \nဖုန်း-09-783741751 \nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်မိနယ်၊ Star City ကယ်စင်အိမ်ရာ\nမိေတာ်စီမံကိန်း၊ သံလွင်ရိပ်မွန်အ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 26,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၄၊  ၂၀၂၆\nေပျာက်ဆုံးေကာင်း\nေပျာက်ဆုံးေကာင်း\nစစ်ကိုင်းတိုင်းေဒသကီး၊ ဘုတလင် \nမိနယ်၊ ေနပူကုန်းရွာေန   ဦးေကျာ် \nတင်၏သား   ဦးမိုးေဇာ်ဟိန်း[၅/ \nဘတလ(ိုင်) ၀၈၄၇၈၈] ၏ ိုင်ငံကူး \nလက်မှတ်(မမှတ်မိ)မှာ ေပျာက်ဆုံး \nသွားပါသြဖင့်       ေတွရှိပါက \nအေကာင်းကားေပးပါရန်။ \nဖုန်း-၀၉-၉၅၂၁၁၃၇၉၁\nဖုန်း-၀၉-၉၅၂၁၁၃၇၉၁\nေမွးသက ရာဇ်အမှန်\nေမွးသက ရာဇ်အမှန်\nဦးေဇယျာစိုး၏  သမီး၊  \nစစ်ကိုင်းတိုင်းေဒသကီး၊ မုံရွာမ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 27,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၄၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \nကုန်အမှတ်တံဆိပ်အသိေပးေကညာြခင်း\nကုန်အမှတ်တံဆိပ်အသိေပးေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ ပန်းဘဲတန်းမိနယ်၊ (၈)ရပ်ကွက်၊ ဗိုလ်ဆွန်ပက် \nလမ်း၊ အမှတ်(၃၂၇)၊ ပထမထပ်(ယာ)ေန ေဒ သိဂ   လှ (ဘ) ဦးတင်လှ [၁၂/ပဘတ \n(ိုင်)၀၂၈၀၉၅]သည်    ေအာက်တွင်ေဖာ်ြပထားေသာ    ကုန်အမှတ်တံဆိပ်အား \nရန်ကုန်မိစာချပ်စာတမ်းမှတ်ပုံတင်ုံးတွင် မှတ်ပုံတင်သွင်းထားသည့် အမှတ် \nတံ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-06",
-      "page": 28,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5511",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၄၊   ၂၀၂၆\nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်\nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်\nေဆာက်လုပ်ေရးဝန်ကီးဌာန \nေဆာက်လုပ်ေရးဝန်ကီးဌာန \nတံတားဦးစီးဌာန၊ ေနြပည်ေတာ်\nတံတားဦးစီးဌာန၊ ေနြပည်ေတာ်\nတင်ဒါအမှတ်- DOB/Maintenance/2026-2027/NPT/004\nအိတ်ဖွင့်တင်ဒါ\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nေခ ယူြခင်း\n၁။ ေဆာက်လုပ်ေရးဝန်ကီးဌာန၊ တံတားဦးစီးဌာနမှ ၂၀၂၆-၂၀၂၇ ဘ  ာေရးှစ် \nအတွင်း ေအာက်ပါလုပ်ငန်းများအား ြမန်မာကျပ်ေငွြဖ"
+      "excerpt": "7\nwww.gnlm.com.mm\n7  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nMYANMAR Fertilizer, \nSeed and Pesticide En­\ntrepreneurs Association \n(MFSPEA) has released \nits fertilizer reference \nprices for the Yangon Re­\ngion, effective through 31 \nDecember 2026.\nThe reference rates \nper 50-kilogramme bag \nare set at K124,600 for \nurea fertilizer (large \ngranular), K115,700 for \nurea fertilizer ("
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-06",
+      "issue_date": "2026-12-07",
+      "page": 9,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
+      "status": "needs_review",
+      "excerpt": "10\n7  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nDELICACY/NEWS QUIZ \nTraditional\nMyanmar Delicacy\nSteamed Glutinous Rice \nOn a gentle, sunlit morning, unwrap a warm parcel \nof steamed glutinous rice wrapped in a fresh green \nleaf, and a fragrant cloud of steam rises, carrying the \ndelicate aromas of glutinous rice, ground sesame and \nfreshly grated coconut. \nA beloved staple of"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-07",
+      "page": 10,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
+      "status": "needs_review",
+      "excerpt": "11\nwww.gnlm.com.mm\n7  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nDELICACY/NATIONAL\nTraditional Myanmar Delicacy\nFROM PAGE 10\nFor black glutinous rice: \nBecause the outer lay­\ner of black glutinous rice is \nfirmer, soak it for at least \n6-8 hours, preferably over­\nnight. This will help ensure \nthat the rice becomes ten­\nder rather than remaining \nhard after steaming. \n2. Prepare the beans \nFor"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-07",
       "page": 2,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
       "status": "needs_review",
       "excerpt": "2\n6  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nTHE second-day session \nof the sixth plenary meet­\ning of the Ninth 47-Mem­\nber State Sangha Maha \nNayaka Committee was \nheld at the Wizaya Min­\ngala Dhamma Thabin \nHall on the Thiri Mingala \nKaba Aye Hill in Yangon \nyesterday.\nPresent at the occa­\nsion were members of \nthe State Sangha Maha \nNayaka Committee led \nby Pre"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-06",
-      "page": 9,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5670",
-      "status": "needs_review",
-      "excerpt": "10\n4  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nMRF deploys rice processing trainees to \nmills across Nay Pyi Taw, 3 regions\nGRADUATES of a rice \nmilling and processing \ntechnology course have \nbeen hired at rice mills \nin Nay Pyi Taw and three \nregions, according to the \nMyanmar Rice Federation.\nThe federation, in \npartnership with the De­\npartment of Technical, \nVoc"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-06",
-      "page": 10,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5670",
-      "status": "needs_review",
-      "excerpt": "11\nwww.gnlm.com.mm\n4  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nTHE Government is plac­\ning particular emphasis on \nworking with neighbour­\ning and regional countries \nto crack down on online \nscams and illegal online \ngambling, which threaten \nglobal socioeconomic de­\nvelopment and national \nsecurity. It aims to elimi­\nnate these activities com­\npletely and permanently. \nIn the Shwe Kokko ar"
     }
   ],
   "errors": []
