@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-07T10:33:18.305655+00:00",
+  "updated_at": "2026-12-08T12:23:41.868590+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5914",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5912",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5908",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-07",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5906",
+      "source": "km",
+      "issue_date": "2026-12-08",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5517",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-07",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-08",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5682",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-07",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5673",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,23 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
+      "page": 24,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၈၊  ၂၀၂၆\nသင့်ေသွးြဖင့်\nသင့်ေသွးြဖင့်\nအသက် ကယ်ပါ\nအသက် ကယ်ပါ\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်မိ၊ ရန်ကင်းမိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၃၈-ကံဘဲ့)၊ ေြမကွက် \nအမှတ်(၂၁)၊ အကျယ်အဝန်း(ဝ.ဝ၁၈ ဧက)ရှိ ှစ်(၆၀)ဂရန်ေြမကွက်ှင့် ယင်းေြမ \nကွက်ေပ ရှိ ရန်ကုန်မိ၊ ရန်ကင်းမိနယ်၊ (၉)ရပ်ကွက်၊ သရဖီလမ်း၊ ြခံအမှတ်(၁)\nဟုေခ တွင်ေသာ အိမ်ြခံေြမကွက်ှင့်တကွ အကျိးခံစားခွင"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-08",
+      "page": 25,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ    ၈၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည် \nမိနယ်၊ မိသစ်- ၂ ရပ်ကွက်၊ \nအကွက်အမှတ် (ဆ-၃)၊ ဦးပိုင် \nအမှတ် (၄၅-က)၊ ၆၉x၇၀ ကား၊ \n၁၀၇x၁၀၈ လမ်းကားရှိ ဂရန် \nေြမကွက်  အမည်ေပါက်သူ \nဦးေကျာ်မျိးေအာင်ထံမှ မှတ်ပုံ \nတင်  အေရာင်းအဝယ်စာချပ် \nအမှတ် (၁၆၁၉/၂၀၂၆)ြဖင့် ဝယ်ယူ \nခဲ့ေသာ ဦးတင်ေအာင်ဝင်း [၉/\nမရမ(ိုင်) ၀၂၂၈၁၄]၊ ေဒ ခင်မျိး \nေအး [၉/မနတ(ိုင်) ၀၆၈၅၀၁]\nတိုက အမ တွဲအမှတ် (၃၈၂"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-08",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
@@ -77,7 +93,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
@@ -85,47 +101,23 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ   ၇၊  ၂၀၂၆\nကန့်ကွက်ိုင်ပါေကာင်း\nကန့်ကွက်ိုင်ပါေကာင်း\nရန်ကုန်မိ၊ ဒဂုံမိသစ်(ဆိပ်ကမ်း)မိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၈၂)၊ ေြမကွက်အမှတ် (၁၀၄၆)၊ ဧရိယာ \n(၀.၀၅၅) ဧက၊ ေြမအမျိးအစား ှစ် (၆၀) ဂရန်ေြမှင့် ယင်းေြမေပ ရှိ အမှတ်(၁၀၄၆)၊ ေစတနာ(၂)လမ်း၊ ၈၂ - \nရပ်ကွက်၊ ဒဂုံမိသစ် (ဆိပ်ကမ်း) မိနယ်၊ ရန်ကုန်မိဟုေခ တွင်ေသာ ေြမှင့် အကျိးခံစားခွင့်အရပ်ရပ်တိုသည် \nမိေြမစာရင်းတွင် ဦးမျိး"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-07",
-      "page": 24,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
+      "source": "gnlm",
+      "issue_date": "2026-12-08",
+      "page": 6,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5682",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၅၊  ၂၀၂၆\nအများသိေစရန်ေကညာြခင်း \nအများသိေစရန်ေကညာြခင်း \nရန်ကုန်တိုင်းေဒသကီး၊ မဂ  လာဒုံမိနယ်၊ ေပါက်ကုန်းရပ်ကွက်၊ \nအပိုင်း(၁၀)၊ မɤ သကလမ်း၊ ဧရိယာ အလျား၅၀ x အနံ ၃၃ (စုစုေပါင်း \n၁၆၅၀ စတုရန်းေပ) ေြမကွက်၊ ေရ၊ မီးှင့် အကျိးခံစားခွင့်အားလုံးကို \nလက်ရှိတရားဝင်ပိုင်ဆိုင်ပီး လ ဲေြပာင်းေရာင်းချပိုင်ခွင့်ရှိေကာင်း ဝန်ခံ \nေြပာဆိုသူ ဦးသီဟရဲေအာင် [၁၂/သဃက(ိုင်)၁၈၆၇၉၁]ထံမှ က ်ုပ်၏ \nမိတ်ေဆွြဖ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-07",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၅၊ ၂၀၂၆\nဖခင်အမည်မှန်\nဖခင်အမည်မှန်\nရန်ကုန်တိုင်းေဒသကီး၊ အင်းစိန် \nခိုင်၊ လ င်သာယာ(အေရှပိုင်း)မိနယ်၊ \nအမှတ်(၁၇)၊ အေြခခံပညာအထက် \nတန်းေကျာင်း Grade-5 မှ ေမာင်လမင်း \nသာှင့် Grade-8 မှ မလရိပ်ေမတို၏ \nဖခင်အမည်မှန်မှာ ဦးသက်ိုင် [၇/\nမညန(ိုင်)၁၀၉၃၃၄]ြဖစ်ပါေကာင်း။\n \n     ဦးသက်ိုင် \nဦးသက်ိုင် \n[၇/မညန(ိုင်)၁၀၉၃၃၄]\n[၇/မညန(ိုင်)၁၀၉၃၃၄]\nကန့်ကွက်ိုင်ေကာင်းအများသိေစရန် ေကညာြခင်း\nကန့်ကွက်"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-07",
-      "page": 28,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၅၊   ၂၀၂၆\nေနြပည်ေတာ်စည်ပင်သာယာေရးေကာ်မတီ \nေနြပည်ေတာ်စည်ပင်သာယာေရးေကာ်မတီ \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\n၁။ ေနြပည်ေတာ်စည်ပင်သာယာေရးေကာ်မတီ၊ အင်ဂျင်နီယာဌာန (အေဆာက် \nအအုံ)မှ ၂၀၂၆-၂၀၂၇ခု၊ ဘ  ာေရးှစ် ေငွလုံးေငွရင်းအသုံးစရိတ်ြဖင့် ေဆာင်ရွက် \nမည့် မိေတာ်ခန်းမှင့် လယ်ေဝးမိနယ် သီရိမဂ  လာခန်းမတိုတွင် ေလေအး \nေပးစက်(၅၇)လုံးှင့် ဆက်စပ်ပစ ည်းများ ဝယ်ယူတပ်ဆင်ြခင်းလုပ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-07",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5515",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၅၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်ခိုင်၊ သန်လျင်မိနယ်၊ မိမေတာင် \nရပ်ကွက်၊ သတိပ  ာန်လမ်းှင့် ေဈးချိလမ်းေထာင့်၊ အကွက်အမှတ်(၁၃)၊ \nြမနီစီပါယ်ေဈးကွက်၊ ဦးပိုင်အမှတ်(၄၉)၊ ဧရိယာ(ဝ.ဝ၇၅) ဧကအကျယ်ရှိ \nေြမမှာ ဂရန်အမ တွဲအမှတ်-RPNO - 145 V/2006-2007 အရ ေဒ ြမသန်း \nအမည်ေပါက် ဂရန်ေြမကွက်ြဖစ်ပါသည်။ ဂရန်အ"
+      "excerpt": "6\n8  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nMyanmar and Malaysia coordinate efforts \nfor 3rd repatriation of 1,450 Myanmar \nnationals from Malaysian Detention Centres\nIN line with humanitarian \nprinciples and through close \nbilateral cooperation between \nthe Governments of Myan­\nmar and Malaysia, the Gov­\nernment of the Republic of \nthe Union of Myanmar has \nfacil"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
@@ -133,7 +125,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 9,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
@@ -141,7 +133,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 10,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
@@ -149,7 +141,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-07",
+      "issue_date": "2026-12-08",
       "page": 2,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
       "status": "needs_review",
