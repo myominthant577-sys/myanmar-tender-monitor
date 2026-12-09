@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-08T12:23:41.868590+00:00",
+  "updated_at": "2026-12-09T13:41:28.546424+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5916",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5914",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5912",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-08",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5908",
+      "source": "km",
+      "issue_date": "2026-12-09",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-08",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5517",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-09",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5687",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5682",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-08",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,39 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
+      "page": 20,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၉၊  ၂၀၂၆\nဖခင်အမည်မှန်\nဖခင်အမည်မှန်\nမွန်ြပည်နယ်၊ ေမာ်လမိင်မိ၊ \nဖက်ခင်းရပ်ရှိ  ADHIPATI-MON \nကိုယ်ပိုင် အထက်တန်းေကျာင်း၊ \nGrade-9 တွင် ပညာသင်ကား \nေနေသာ မိမိုးန ာဦး၏ ဖခင် \nအမည်မှန်မှာ မင်းနန်းေထာ ြဖစ်ပါ \nေကာင်း။             မင်းနန်းေထာ\nမင်းနန်းေထာ\nေပျာက်ဆုံးေကာင်း\nေပျာက်ဆုံးေကာင်း\nက န်ေတာ် ဦးေကျာ်ေကျာ် \nထွန်း[၁၀/မလမ(ိုင်)၁၄၇၇၂၇] \n၏ ိုင်ငံကူးလက်မှတ်-ME- \n960820 ေပျာက်ဆုံးသွားပါသ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-09",
+      "page": 23,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၉၊  ၂၀၂၆\nအိတ်ဖွင့်တင်ဒါ တင်သွင်းရန်ဖိတ်ေခ ြခင်း\nအိတ်ဖွင့်တင်ဒါ တင်သွင်းရန်ဖိတ်ေခ ြခင်း\n၁။  \nေခ ယူသည့်တင်ဒါ  \n-  ရန်ကုန်တက သိုလ်၏ (၁၃၂) ကိမ်ေြမာက် ဘွဲှင်း \n \n \n  သဘင်အခမ်းအနားတွင် (ဘွဲှင်းသဘင်ခန်းမ \n \n \n  အတွင်း) ဓာတ်ပုံှင့် ဗီဒီယိုိုက်ကူးေရးလုပ်ငန်း\n၂။  \nတင်ဒါသက်တမ်း  \n-  ၁-၁-၂၀၂၇ ရက်မှ ၃- ၁ -၂၀၂၇ ရက်အထိ\n၃။  \nတင်ဒါပုံစံေရာင်းချမည့် -  ရန်ကုန်တက သိုလ်၊ ဘွဲှင်းသဘင်ဌာန\n \nေနရာ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-09",
+      "page": 25,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၉၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည်မိနယ်၊ ထွန်တုံးရပ်ကွက်၊ အကွက် \nအမှတ်-ဖဖ-၄၊ ဦးပိုင်အမှတ်-၂၄/၅၀x၅၁ကား၊ ၁၁၀ x ၁၁၁လမ်းကားရှိ \nဂရန်ေြမကွက်အား အမည်ေပါက်သူ ဦးတင်မျိးွယ် [၉/သပက(ိုင်)၀၂၀၂၃၈]\nက ဂရန်စာချပ်မူရင်းှင့် ဆက်စပ်စာရွက်စာတမ်းမူရင်းများမှာ ငလျင်ဒဏ် \nေကာင့် အေဆာက်အဦပိကျပျက်စီးစ် ေပျာက်ဆုံးသွားပါသြဖင့် ရဲစခန်း၊ \nရပ်ကွက် အုပ်ချပ်ေရးမှးုံးေထာက်ခံချက်၊"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-09",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၉၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်မိ၊ မရမ်းကုန်းမိနယ်၊ (၁)ရပ်ကွက်၊ မိသစ်(၃)လမ်း(ခ)ဧည့်မထ \nလမ်း၊ အမှတ်(၁၂၇)၊(၂)ခန်းတွဲ (၆) ထပ်တိုက်၏ ပɥ မထပ်(၆)လ ာ၊ (ေခါင်းရင်းခန်း၊ \nဘီ)၊ (၁၁.၅x၄၈)ေပရှိတိုက်ခန်းှင့်ယင်းတိုက်ခန်းေပ ရှိ အကျိးခံစားခွင့်အရပ်ရပ် \nအားလုံးတိုကို  လက်ရှိထားပိုင်ဆိုင်၍ တရားဝင် လ ဲေြပာင်းေရာင်းချခွင့်ရှိသူ \nေဒ မူမူဆန်း [၁"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-09",
       "page": 24,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
       "status": "needs_review",
@@ -77,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5522",
       "status": "needs_review",
@@ -85,7 +117,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
@@ -93,7 +125,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
@@ -101,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5520",
       "status": "needs_review",
@@ -109,7 +141,15 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5687",
+      "status": "needs_review",
+      "excerpt": "7\nwww.gnlm.com.mm\n9  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE Kyaiktiyo Pagoda Board of Trustees \nhas invited open tenders to purchase \n30,000 gold foils, each measuring 1.5 inch­\nes by 1.5 inches. Interested parties must \nsubmit an application and supporting \ndocuments to the board’s office at Kinmon \ncamp by 16 December.\nRequired documents include house­\nhold registration, a"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-09",
       "page": 6,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5682",
       "status": "needs_review",
@@ -117,7 +157,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
@@ -125,7 +165,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 9,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
@@ -133,19 +173,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-08",
+      "issue_date": "2026-12-09",
       "page": 10,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5679",
       "status": "needs_review",
       "excerpt": "11\nwww.gnlm.com.mm\n7  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nDELICACY/NATIONAL\nTraditional Myanmar Delicacy\nFROM PAGE 10\nFor black glutinous rice: \nBecause the outer lay­\ner of black glutinous rice is \nfirmer, soak it for at least \n6-8 hours, preferably over­\nnight. This will help ensure \nthat the rice becomes ten­\nder rather than remaining \nhard after steaming. \n2. Prepare the beans \nFor"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-08",
-      "page": 2,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5676",
-      "status": "needs_review",
-      "excerpt": "2\n6  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nTHE second-day session \nof the sixth plenary meet­\ning of the Ninth 47-Mem­\nber State Sangha Maha \nNayaka Committee was \nheld at the Wizaya Min­\ngala Dhamma Thabin \nHall on the Thiri Mingala \nKaba Aye Hill in Yangon \nyesterday.\nPresent at the occa­\nsion were members of \nthe State Sangha Maha \nNayaka Committee led \nby Pre"
     }
   ],
   "errors": []
