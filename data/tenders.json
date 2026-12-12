@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-11T17:10:27.686052+00:00",
+  "updated_at": "2026-12-12T16:06:25.710489+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5925",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5922",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5918",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-11",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5916",
+      "source": "km",
+      "issue_date": "2026-12-12",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-11",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-12",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5690",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-11",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5687",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,31 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
+      "page": 22,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၁၂၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ မဟာေအာင်ေြမ \nမိနယ်၊ မဟာမိင်(၁)ရပ်ကွက်၊ \nအကွက်အမှတ်(ဓ-၁)၊ ဦးပိုင်အမှတ် \n(၉၂)ခဲစင်း၊ ၄၁လမ်း၊ ၆၇x၆၈လမ်း \nကားရှိ ဂရန်ေြမကွက်  အမည် \nေပါက်သူ  ေဒ ွန့်ွန့်၏  (SP \nရရှိသူ ဦးမိုးသက်) ထံမှ မှတ်ပုံတင် \nအေရာင်းအဝယ် စာချပ်အမှတ် \n(၂၁၄၈/၂၀၂၆) ြဖင့် ဝယ်ယူခဲ့ေသာ \nဦးေနလင်း [၉/မရမ(ိုင်)၀၂၈၁၈၇]၊ \nေဒ ကကိုင်   [၈/ပမန(ိုင်) \n၀၇၂၆၅၇] တိုက အမ တွဲအ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-12",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၂၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n \n  \n  \nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး ၊  ဒဂုံမိသစ် (ေြမာက်ပိုင်း) မိနယ်၊  (၃၂)ရပ်ကွက်၊  \nြပည်သာယာ (၁)လမ်း၊ အမှတ်-၆၅၉၊ ၂ ခန်းတွဲ RC (၆)ထပ်တိုက်၊ တိုက်ကိုမျက်ှာ \nမူလ င် ဘယ်ြခမ်း (ေြမညီထပ်)၊ ( ၁၇x၅၄ )ေပအကျယ်အဝန်းရှိ တိုက်ခန်းှင့် \nအကျိးခံစားခွင့်များအရပ်ရပ်တိုကို တရားဝင်ပိုင်ဆိုင်ပီးေရာင်းချပိုင်ခ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-12",
+      "page": 29,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၂၊  ၂၀၂၆\nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \n၄၈- ေပ) ရှိေသာ ပɥ မထပ် (၆)လ ာ (တိုက်မျက်ှာမူလ င် \n၄၈- ေပ) ရှိေသာ ပ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-12",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "status": "needs_review",
@@ -77,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 22,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "status": "needs_review",
@@ -85,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 24,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "status": "needs_review",
@@ -93,7 +117,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "status": "needs_review",
@@ -101,7 +125,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
       "status": "needs_review",
@@ -109,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
@@ -117,7 +141,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 21,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
@@ -125,7 +149,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
@@ -133,7 +157,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
@@ -141,7 +165,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
@@ -149,47 +173,23 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5527",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ   ၁၀၊   ၂၀၂၆\nGRG International Co., Ltd, တင်ဒါေခ ယူ ေရာင်းချေရးေကာ်မတီ \nGRG International Co., Ltd, တင်ဒါေခ ယူ ေရာင်းချေရးေကာ်မတီ \nအိတ်ပိတ်တင်ဒါေခ ယူြခင်း\nအိတ်ပိတ်တင်ဒါေခ ယူြခင်း\n၁။  ရန်ကုန်တိုင်းေဒသကီး၊ တာေမွမိနယ်၊ မာန်ေအာင်ရပ်ကွက်၊ အေရှြမင်းပိင်ကွင်းလမ်း၊ \n၈-လ ာ၊ အမှတ်(၂-က)၊၁/၁၆ ဂျီ တွင်တည်ရှိေသာ GRG International Co, Ltd. ၏ \nစက်ုံမှထွက်ရှိမည့် အစာဖတ်၊ ကန်ခပ်အှစ်-အစာဖတ်၊ ဖွ"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-11",
-      "page": 20,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
+      "source": "gnlm",
+      "issue_date": "2026-12-12",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၉၊  ၂၀၂၆\nဖခင်အမည်မှန်\nဖခင်အမည်မှန်\nမွန်ြပည်နယ်၊ ေမာ်လမိင်မိ၊ \nဖက်ခင်းရပ်ရှိ  ADHIPATI-MON \nကိုယ်ပိုင် အထက်တန်းေကျာင်း၊ \nGrade-9 တွင် ပညာသင်ကား \nေနေသာ မိမိုးန ာဦး၏ ဖခင် \nအမည်မှန်မှာ မင်းနန်းေထာ ြဖစ်ပါ \nေကာင်း။             မင်းနန်းေထာ\nမင်းနန်းေထာ\nေပျာက်ဆုံးေကာင်း\nေပျာက်ဆုံးေကာင်း\nက န်ေတာ် ဦးေကျာ်ေကျာ် \nထွန်း[၁၀/မလမ(ိုင်)၁၄၇၇၂၇] \n၏ ိုင်ငံကူးလက်မှတ်-ME- \n960820 ေပျာက်ဆုံးသွားပါသ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-11",
-      "page": 23,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၉၊  ၂၀၂၆\nအိတ်ဖွင့်တင်ဒါ တင်သွင်းရန်ဖိတ်ေခ ြခင်း\nအိတ်ဖွင့်တင်ဒါ တင်သွင်းရန်ဖိတ်ေခ ြခင်း\n၁။  \nေခ ယူသည့်တင်ဒါ  \n-  ရန်ကုန်တက သိုလ်၏ (၁၃၂) ကိမ်ေြမာက် ဘွဲှင်း \n \n \n  သဘင်အခမ်းအနားတွင် (ဘွဲှင်းသဘင်ခန်းမ \n \n \n  အတွင်း) ဓာတ်ပုံှင့် ဗီဒီယိုိုက်ကူးေရးလုပ်ငန်း\n၂။  \nတင်ဒါသက်တမ်း  \n-  ၁-၁-၂၀၂၇ ရက်မှ ၃- ၁ -၂၀၂၇ ရက်အထိ\n၃။  \nတင်ဒါပုံစံေရာင်းချမည့် -  ရန်ကုန်တက သိုလ်၊ ဘွဲှင်းသဘင်ဌာန\n \nေနရာ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-11",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၉၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည်မိနယ်၊ ထွန်တုံးရပ်ကွက်၊ အကွက် \nအမှတ်-ဖဖ-၄၊ ဦးပိုင်အမှတ်-၂၄/၅၀x၅၁ကား၊ ၁၁၀ x ၁၁၁လမ်းကားရှိ \nဂရန်ေြမကွက်အား အမည်ေပါက်သူ ဦးတင်မျိးွယ် [၉/သပက(ိုင်)၀၂၀၂၃၈]\nက ဂရန်စာချပ်မူရင်းှင့် ဆက်စပ်စာရွက်စာတမ်းမူရင်းများမှာ ငလျင်ဒဏ် \nေကာင့် အေဆာက်အဦပိကျပျက်စီးစ် ေပျာက်ဆုံးသွားပါသြဖင့် ရဲစခန်း၊ \nရပ်ကွက် အုပ်ချပ်ေရးမှးုံးေထာက်ခံချက်၊"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-11",
-      "page": 27,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5525",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၉၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်မိ၊ မရမ်းကုန်းမိနယ်၊ (၁)ရပ်ကွက်၊ မိသစ်(၃)လမ်း(ခ)ဧည့်မထ \nလမ်း၊ အမှတ်(၁၂၇)၊(၂)ခန်းတွဲ (၆) ထပ်တိုက်၏ ပɥ မထပ်(၆)လ ာ၊ (ေခါင်းရင်းခန်း၊ \nဘီ)၊ (၁၁.၅x၄၈)ေပရှိတိုက်ခန်းှင့်ယင်းတိုက်ခန်းေပ ရှိ အကျိးခံစားခွင့်အရပ်ရပ် \nအားလုံးတိုကို  လက်ရှိထားပိုင်ဆိုင်၍ တရားဝင် လ ဲေြပာင်းေရာင်းချခွင့်ရှိသူ \nေဒ မူမူဆန်း [၁"
+      "excerpt": "7\nwww.gnlm.com.mm\n12  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE National Manage­\nment Degree College will \nlaunch a three-month \nCertificate in Digital Ad­\nvertising (CDA) course on \n21 December, its academic \naffairs department said.\nThe programme, fo­\ncusing on advertising cre­\native production skills, is \nopen to Myanmar citizens \nof any age who have passed \nthe matriculation"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
       "status": "needs_review",
@@ -197,7 +197,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 12,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
       "status": "needs_review",
@@ -205,19 +205,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-11",
+      "issue_date": "2026-12-12",
       "page": 12,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5690",
       "status": "needs_review",
       "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n10  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nCLAIMS DAY NOTICE\nM.V UNI ACCORD VOY.NO. (0419W)\nConsignees of cargo carried on M.V UNI ACCORD \nVOY.NO. (0419W) are hereby notified that the vessel \nwill be arriving on 10-12-2026 and cargo will be \ndischarged into the premises of AWPT where it will lie \nat the consignee’s risk and expenses and subject to the \nbyelaw"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-11",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5687",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n9  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE Kyaiktiyo Pagoda Board of Trustees \nhas invited open tenders to purchase \n30,000 gold foils, each measuring 1.5 inch­\nes by 1.5 inches. Interested parties must \nsubmit an application and supporting \ndocuments to the board’s office at Kinmon \ncamp by 16 December.\nRequired documents include house­\nhold registration, a"
     }
   ],
   "errors": []
