@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-13T15:02:39.033011+00:00",
+  "updated_at": "2026-12-14T16:23:38.038260+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-13",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5928",
+      "issue_date": "2026-12-14",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5933",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5929",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-14",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5925",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-13",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5922",
+      "source": "km",
+      "issue_date": "2026-12-14",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5533",
+      "issue_date": "2026-12-14",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-14",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5702",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5699",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-13",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,23 +69,39 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၁၄၊   ၂၀၂၆\nေဆာက်လုပ်ေရးဝန်ကီးဌာန၊ တံတားဦးစီးဌာန \nေဆာက်လုပ်ေရးဝန်ကီးဌာန၊ တံတားဦးစီးဌာန \nပုဗ သီရိ မိပတ်လမ်း၊ ရထားလမ်းခုံးေကျာ်တံတား \nပုဗ သီရိ မိပတ်လမ်း၊ ရထားလမ်းခုံးေကျာ်တံတား \nတည်ေဆာက်ေရးစီမံကိန်းအဖွဲ \nတည်ေဆာက်ေရးစီမံကိန်းအဖွဲ \nအိတ်ဖွင့်တင်ဒါ ေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါ ေခ ယူြခင်း\nေဆာက်လုပ်ေရးဝန်ကီးဌာန၊ တံတားဦးစီးဌာန၊ ပုဗ သီရီမိပတ်လမ်း၊ \nရထားလမ်း ခုံးေကျာ်တံတားတည်ေဆာက်ေရး"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-14",
+      "page": 30,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၄၊  ၂၀၂၆\n“ရန်ကုန်တိုင်းေဒသကီး၊ ေတာင်ဥက လာပမိနယ်၊ \n“ရန်ကုန်တိုင်းေဒသကီး၊ ေတာင်ဥက လာပမိနယ်၊ \nေြမတိုင်းရပ်ကွက်အမှတ်(၆)၊ အင်းဝ(၂၀)လမ်း၊ ေြမကွက်အမှတ် \nေြမတိုင်းရပ်ကွက်အမှတ်(၆)၊ အင်းဝ(၂၀)လမ်း၊ ေြမကွက်အမှတ် \n(၁၈၁/ခ+၁၈၂/က) ေြမကွက်ေပ တွင်ေဆာက်လုပ်ထားေသာ \n(၁၈၁/ခ+၁၈၂/က) ေြမကွက်ေပ တွင်ေဆာက်လုပ်ထားေသာ \n(၂)ခန်းတွဲ (၆)ထပ်တိုက်အေဆာက်အဦ၏ ပɥ မထပ်၊ (၆)လ ာ\n(၂)ခန်းတွဲ (၆)ထပ်တိုက်အေဆာက်အဦ၏ ပɥ မ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-14",
       "page": 10,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5533",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ     ၁၃၊   ၂၀၂၆\nမိုးေကာင်း     ဒီဇင်ဘာ     ၁၂\nကချင်ြပည်နယ် မိုးေကာင်းမိနယ် နမ တီး-ြမေတာင်ေကျးရွာချင်း \nဆက်လမ်းေပ တွင် အရှည် ေပ ၃၀၀ ရှိ သံကူကွန်ကရစ်တံတားတစ်စင်း \nစတင်တည်ေဆာက်ေနမ ကို ဒီဇင်ဘာ ၁၀ ရက်က တာဝန်ရှိသူများ \nကည့် စစ်ေဆးသည်။\n သမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန ေကျးလက်လမ်း \nဖွံဖိးေရးဦးစီးဌာန(ုံးချပ်)မှ အင်ဂျင်နီယာချပ် ဦးလှခိုင်ှင့် တာဝန်ရှိသူ \nများက ယခုဘ  ာှစ်မှစ"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 23,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5533",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ    ၁၃၊   ၂၀၂၆\nသမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန\nသမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန\nေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာန \nေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာန \nချင်းြပည်နယ် \nချင်းြပည်နယ် \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\n၁။ ချင်းြပည်နယ်ေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာနမှ၂၀၂၆-၂၀၂၇ခု \nဘ  ာေရးှစ် ြပည်နယ်အေထွေထွပိုလ ံရန်ပုံေငွ(GRF)ြဖင့်ေဆာင်ရွက်မည့် \nတ"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 22,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
       "status": "needs_review",
@@ -93,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
       "status": "needs_review",
@@ -101,55 +117,23 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ  ၁၂၊  ၂၀၂၆\nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \n၄၈- ေပ) ရှိေသာ ပɥ မထပ် (၆)လ ာ (တိုက်မျက်ှာမူလ င် \n၄၈- ေပ) ရှိေသာ ပ"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "page": 20,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
+      "source": "gnlm",
+      "issue_date": "2026-12-14",
+      "page": 11,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5702",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၁၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nစမ်းေချာင်းမိနယ်၊ (၁၀)ရပ်ကွက်၊ သံလွင်လမ်း၊ အမှတ်-၉/စီ၊ တည်ရှိရာ \nစမ်းေချာင်းမိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၂၉ဒီ)၊ ေြမကွက်အမှတ်(၄၃၉ စီ/၂-ဘီ၂+ \n၄၃၉စီ/၃ ေအ-၂)၊ ေြမအမျိးအစား-ေြမပိုင်ေြမ၊ အမည်ေပါက် ေဒ ဇင်မာ[၁၂/ဗဟန(ိုင်) \n၀၈၂၇၂၀] ေြမကွက်အား ဇနီးြဖစ်သူ ေဒ သဇင်ေအာင်(ခ)ေဒ ဇင်မာသည်(၂-၂-၂၀၂၆)\nရက်ေန့တွင်ကွယ်လွန်သွားခဲ့ပီး က"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "page": 22,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၁၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည် \nမိနယ်၊   ေအာင်ပင်လယ် \nရပ်ကွက်၊  အကွက်အမှတ် \n(ဆဆ-၁၀)၊ ဦးပိုင်အမှတ် \n(၅၈) ခဲစင်း၊  ၄၉x၅၀ ကား၊ \n၁၀၆x၁၀၇ လမ်းကားရှိ ေတာ \nဂရန်ေြမကွက်   အမည် \nေပါက်သူ ဦးွန့်တင် [၉/မနမ \n(ိုင်) ၀၅၄၈၀၈]က ေတာဂရန် \nစာချပ်ှင့်အတူ   အမ တွဲ \nအမှတ် (၃၉၀၂/၂၀၂၆-၂၀၂၇)\nြဖင့်  ေတာမှမိေြပာင်း၊ \nသက်တမ်းတိုး၊   ဦးပိုင်ခွဲ \nေလ ာက်ထားလာပါသည်။ \nကန့်ကွက်လ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "page": 24,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၁၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊  ချမ်းြမသာစည် \nမိနယ်၊  မိသစ်- ၃ ရပ်ကွက်၊ \nအကွက်အမှတ်(င-၆)၊ ဦးပိုင်အမှတ် \n(၁၅၄)၊ ၁၁၀ လမ်း၊ ၆၂x၆၄ လမ်း \nကားရှိ ဂရန်ေြမကွက် အမည် \nေပါက်သူ ဦးေသာင်းွန့်၏ (SP \nရရှိသူ ဦးေအာင်ေဌး)ထံမှ မှတ်ပုံတင် \nအေရာင်းအဝယ်စာချပ်  အမှတ် \n(၁၈၁၀/၂၀၂၆)ြဖင့် ဝယ်ယူခဲ့ေသာ \nေဒ မိမိလ င်(ခ)ေအးြမင့်[၁၃/တယန \n(ိုင်) ၀၂၁၂၄၁]၊ ဦးေဇယျာထွန်း \n[၉/ခမစ(ိုင်) ၀၄၇၇၇၃]၊ ဦ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "page": 28,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၁၊   ၂၀၂၆\nကန့်ကွက်ိုင်ပါသည်\nကန့်ကွက်ိုင်ပါသည်\nရန်ကုန်တိုင်းေဒသကီး၊ အင်းစိန်မိနယ်၊ ေပါက်ေတာရပ်ကွက်၊ \nမာလာွယ် (၁)လမ်း၊ အမှတ် (၂၆၁) ဟုေခ တွင်ေသာ ေြမကွက်ေပ တွင် \nေဆာက်လုပ်ထားသည့် (၂)ခန်းတွဲ RC (၃)ထပ်တိုက်၏ ေြခရင်းဘက် \nဒုတိယထပ်၊ အကျယ်အဝန်း (၁၃ေပx ၆၃ေပ)ရှိ တိုက်ခန်းှင့် အကျိးခံစားခွင့် \nအရပ်ရပ်အားလုံးတိုကို တရားဝင်ပိုင်ဆိုင်ပီး ဥပေဒှင့်အညီ ေရာင်းချပိုင်ခွင့် \nရှိသူ ေဒ သီရိြမင့"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-13",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5529",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၁၊  ၂၀၂၆\n“ကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း”\n“ကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း”\nရန်ကုန်တိုင်းေဒသကီး၊ လှည်းကူးခိုင်၊ လှည်းကူးမိနယ်၊ သာသနာ့ \nရိပ်သာရပ်ကွက်၊ မိအုပ်စုအေရှပိုင်းလမ်း/မိအုပ်စုမင်းလမ်း၊ အေရှလားေသာ် \nမိအုပ်စုမင်းလမ်း၊ အေနာက်လားေသာ်-ဦးေဇာ်လင်းေအာင်၏ အိမ်ြခံ၊ ေတာင်လား \nေသာ်-ေဒ ယ်ယ်ု၏ အိမ်ြခံ၊ ေြမာက်လားေသာ် ဦးေကျာ်စွာေသာင်း၏ အိမ်ြခံ \nအဆိုပါအလ"
+      "excerpt": "12\n14   DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nECONOMY\nWORLD\nNEWS IN BRIEF\nBelgian government resigns after \nbudget talks fail\nBELGIAN Prime Minister Bart De Wever pulled the plug \non his governing coalition Saturday after failing to agree \na cost-cutting budget following months of wrangling.\nDespite earlier setting an end-of-year deadline for \na deal, the Flemish conservat"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5699",
       "status": "needs_review",
@@ -157,27 +141,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-13",
+      "issue_date": "2026-12-14",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
       "status": "needs_review",
       "excerpt": "7\nwww.gnlm.com.mm\n12  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE National Manage­\nment Degree College will \nlaunch a three-month \nCertificate in Digital Ad­\nvertising (CDA) course on \n21 December, its academic \naffairs department said.\nThe programme, fo­\ncusing on advertising cre­\native production skills, is \nopen to Myanmar citizens \nof any age who have passed \nthe matriculation"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-13",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n11  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nPRESIDENT  U Ye Min \nAung of the Myanmar Rice \nFederation presented a \nsession titled “Myanmar \nRice Industry in 2026” at \nthe SS Rice News Con­\nvention 2026 held on 1-3 \nDecember in Phu Quoc \nIsland, Vietnam, outlining \nprogress, structural trans­\nformation, opportunities \nand challenges facing the \ndomestic sector. \nA"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-13",
-      "page": 12,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5693",
-      "status": "needs_review",
-      "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n11  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nVIETNAM'S new electric \ncar sales hit a record high \nof around 185,000 units \nin 2025, surging roughly \n20-fold as compared to \n2022, making the country \nSouth-East Asia's largest \nmarket, local news out­\nlet VnExpress reported \nThursday, citing the Viet­\nnam Register.\nElectric cars account­\ned for one-third of new c"
     }
   ],
   "errors": []
