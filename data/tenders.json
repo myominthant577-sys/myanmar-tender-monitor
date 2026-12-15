@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-14T16:23:38.038260+00:00",
+  "updated_at": "2026-12-15T20:54:24.271737+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5937",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5935",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-16",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5933",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5929",
-      "pages": 32,
-      "status": "date_unverified"
-    },
-    {
-      "source": "mal",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5925",
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5539",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
-      "pages": 32,
-      "status": "date_unverified"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5709",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5705",
+      "pages": 15,
+      "status": "date_unverified"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-16",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5702",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5699",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-14",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,55 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
+      "page": 26,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ    ၁၆၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊  ြပည်ကီးတံခွန်မိနယ်၊ (ဈ)ရပ်ကွက်၊ အကွက်အမှတ်(ပပ-၅၅)၊ \nဦးပိုင်အမှတ်(၈)၊ ၅၇x၅၈လမ်းကား၊ ၁၃၃x၁၄၄လမ်းကားရှိ ဦးကိုကိုေလး \nအမည်ေပါက်ဂရန်ေြမကွက်အား တရားလို ေဒ ခင်ချိဦးက တရားပိင် ဦးကိုကိုေလး \n(၎င်း၏ SPရရှိသူ ေဒ နီနီဝင်း)အေပ  မှတ်ပုံတင်အေရာင်းအဝယ်စာချပ်ချပ်ေပး\nေစလိုမ ြဖင့် ြပည်ကီးတံခွန်မိနယ် တရားုံးေတာ်၊ တရားမကီးမ အမှတ်(၂၅၇/ \n၂၀၂"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "page": 28,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၆၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ အမရပူရ \nမိနယ်၊ နတ်ေရကန်ရပ်ကွက်၊ \nအကွက်အမှတ်  (၅၈၈-ဂ/E)၊ \nဦးပိုင်အမှတ်(၂၅) ၆၇ လမ်း \nအေနာက်ဘက်၊ ၁၄၆(E)လမ်း \nေတာင်ဘက်ရှိ ဂရန်ေြမကွက် \nအမည်ေပါက်သူ ေဒ သီတာထွန်း \n၏ (SP ရရှိသူ ေဒ လ င်လ င်ေအး) \nထံမှ မှတ်ပုံတင်အေရာင်းအဝယ် \nစာချပ်အမှတ်(၁၁၇/၂၀၂၆) ြဖင့် \nဝယ်ယူခဲ့သူ  ေဒ ှင်းေဝိုင်[၉/\nမဟမ(ိုင်)၀၄၃၁၂၈] က အမ တွဲ \nအမှတ် (၃၉၆၁/၂၀၂၆-၂၀၂၇) \nြဖင့်အမည"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "page": 29,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၁၆၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ မဟာေအာင်ေြမ \nမိနယ်၊ မဟာေအာင်ေြမအေနာက် \nရပ်ကွက်၊    အကွက်အမှတ်(၅၂၇)၊ \nဦးပိုင်အမှတ်   (၄၆-င+၆၂-ဃ+ \n၅၈+၅၉) အတွင်းမှ(၄၆-င+၆၂-ဃ \n+၅၉) ခဲစင်း၊ ၈၂လမ်း၊ ၃၈x၃၉လမ်း \nကားရှိ ဘိုးဘေြမကွက်အမည် \nေပါက်သူ    ေဒ ခင်ခင်ေထွး(ခ)\nခင်ခင်ေလး[၉/မရတ(ိုင်)၀၅၅၃၇၇]\nကအမ တွဲအမှတ်  (၀၂၈၄/ဘ(ခွဲ)/ \n၂၀၂၆-၂၀၂၇)ြဖင့် ဘိုးဘ၊ ဦးပိုင်ခွဲ \nေလ ာက်ထားလာပါသည်။ ကန့်ကွက် \nလိုပါ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "page": 23,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5539",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၅၊  ၂၀၂၆\n  \n  \n  \n   \n  \n  \n  \n  \n  \n  \n  \n  \nရန်ကုန်ပညာေရးတက သိုလ် \nရန်ကုန်ပညာေရးတက သိုလ် \nလူ့စွမ်းအားအရင်းအြမစ်ဖွံဖိးမ ဌာန\nလူ့စွမ်းအားအရင်းအြမစ်ဖွံဖိးမ ဌာန\nဘွဲလွန်အဂ  လိပ်စာဒီပလိုမာသင်တန်း\nဘွဲလွန်အဂ  လိပ်စာဒီပလိုမာသင်တန်း\n[Postgraduate Diploma in English (PGDip.Eng)] \n[Postgraduate Diploma in English (PGDip.Eng)] \nသင်တန်းအပတ်စ်(၁၂) \nသင်တန်းအပတ်စ်(၁၂) \nဖွင့်လှစ်မည့်အစီအစ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "page": 25,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5539",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၁၅၊   ၂၀၂၆\nြမန်မာ့မီးရထား ှစ်(၁၅၀)ြပည့်အထိမ်းအမှတ် \nြမန်မာ့မီးရထား ှစ်(၁၅၀)ြပည့်အထိမ်းအမှတ် \nမဂ ဇင်းအတွက် စာမူများဖိတ်ေခ ြခင်း\nမဂ ဇင်းအတွက် စာမူများဖိတ်ေခ ြခင်း\n၁၈၇၇ ခုှစ်  ေမလ (၁)ရက်ေန့က စတင်ခဲ့ေသာ ြမန်မာ့မီးရထားသည် \nလာမည့် ၂၀၂၇ ခုှစ် ေမလ (၁)ရက်ေန့တွင် ှစ်(၁၅၀) ြပည့်ေြမာက်ေတာ့မည် \nြဖစ်ပါသည်။ ြမန်မာ့မီးရထား ှစ်(၁၅၀)ြပည့် အထိမ်းအမှတ်အေနြဖင့် \nမဂ ဇင်းတစ်ေစာင်ကို ထုတ်ေဝမည် ြဖစ်ပါ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5539",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၅၊  ၂၀၂၆\n  \n  \n  \n  \n  \nသမီးအြဖစ်မှ အေမွြပတ်စွန့်လ တ်ေကာင်း\nသမီးအြဖစ်မှ အေမွြပတ်စွန့်လ တ်ေကာင်း\nအများသိေစရန်ေကညာြခင်း\nအများသိေစရန်ေကညာြခင်း\nပဲခူးတိုင်းေဒသကီး၊ ေပါင်းတည်မိ၊ ပျ်းပင်ကန်ရပ်ကွက်၊ (၄၁)လမ်းေန \nက ်ုပ်၏မိတ်ေဆွများြဖစ်သူ ဦးသိန်းေဆွ+ေဒ အုံးကည်တို၏ လ ဲအပ် န်ကား \nချက်အရ အများသိေစရန် ေကညာအပ်ပါသည်။ က ်ုပ်မိတ်ေဆွြဖစ်သူများ၏ \nသမီးြဖစ်သူ မှင်းအိခိုင် [၇/ပတတ(ိုင်)"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-16",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
       "status": "needs_review",
@@ -77,75 +125,35 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5536",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ  ၁၄၊  ၂၀၂၆\n“ရန်ကုန်တိုင်းေဒသကီး၊ ေတာင်ဥက လာပမိနယ်၊ \n“ရန်ကုန်တိုင်းေဒသကီး၊ ေတာင်ဥက လာပမိနယ်၊ \nေြမတိုင်းရပ်ကွက်အမှတ်(၆)၊ အင်းဝ(၂၀)လမ်း၊ ေြမကွက်အမှတ် \nေြမတိုင်းရပ်ကွက်အမှတ်(၆)၊ အင်းဝ(၂၀)လမ်း၊ ေြမကွက်အမှတ် \n(၁၈၁/ခ+၁၈၂/က) ေြမကွက်ေပ တွင်ေဆာက်လုပ်ထားေသာ \n(၁၈၁/ခ+၁၈၂/က) ေြမကွက်ေပ တွင်ေဆာက်လုပ်ထားေသာ \n(၂)ခန်းတွဲ (၆)ထပ်တိုက်အေဆာက်အဦ၏ ပɥ မထပ်၊ (၆)လ ာ\n(၂)ခန်းတွဲ (၆)ထပ်တိုက်အေဆာက်အဦ၏ ပɥ မ"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-14",
+      "source": "gnlm",
+      "issue_date": "2026-12-16",
       "page": 10,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5709",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ     ၁၃၊   ၂၀၂၆\nမိုးေကာင်း     ဒီဇင်ဘာ     ၁၂\nကချင်ြပည်နယ် မိုးေကာင်းမိနယ် နမ တီး-ြမေတာင်ေကျးရွာချင်း \nဆက်လမ်းေပ တွင် အရှည် ေပ ၃၀၀ ရှိ သံကူကွန်ကရစ်တံတားတစ်စင်း \nစတင်တည်ေဆာက်ေနမ ကို ဒီဇင်ဘာ ၁၀ ရက်က တာဝန်ရှိသူများ \nကည့် စစ်ေဆးသည်။\n သမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန ေကျးလက်လမ်း \nဖွံဖိးေရးဦးစီးဌာန(ုံးချပ်)မှ အင်ဂျင်နီယာချပ် ဦးလှခိုင်ှင့် တာဝန်ရှိသူ \nများက ယခုဘ  ာှစ်မှစ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "page": 23,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5534",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၃၊   ၂၀၂၆\nသမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန\nသမဝါယမှင့် ေကျးလက်ဖွံဖိးေရးဝန်ကီးဌာန\nေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာန \nေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာန \nချင်းြပည်နယ် \nချင်းြပည်နယ် \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\n၁။ ချင်းြပည်နယ်ေကျးလက်ေဒသဖွံဖိးတိုးတက်ေရးဦးစီးဌာနမှ၂၀၂၆-၂၀၂၇ခု \nဘ  ာေရးှစ် ြပည်နယ်အေထွေထွပိုလ ံရန်ပုံေငွ(GRF)ြဖင့်ေဆာင်ရွက်မည့် \nတ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "page": 22,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၁၂၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ မဟာေအာင်ေြမ \nမိနယ်၊ မဟာမိင်(၁)ရပ်ကွက်၊ \nအကွက်အမှတ်(ဓ-၁)၊ ဦးပိုင်အမှတ် \n(၉၂)ခဲစင်း၊ ၄၁လမ်း၊ ၆၇x၆၈လမ်း \nကားရှိ ဂရန်ေြမကွက်  အမည် \nေပါက်သူ  ေဒ ွန့်ွန့်၏  (SP \nရရှိသူ ဦးမိုးသက်) ထံမှ မှတ်ပုံတင် \nအေရာင်းအဝယ် စာချပ်အမှတ် \n(၂၁၄၈/၂၀၂၆) ြဖင့် ဝယ်ယူခဲ့ေသာ \nဦးေနလင်း [၉/မရမ(ိုင်)၀၂၈၁၈၇]၊ \nေဒ ကကိုင်   [၈/ပမန(ိုင်) \n၀၇၂၆၅၇] တိုက အမ တွဲအ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "page": 27,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၂၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n \n  \n  \nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး ၊  ဒဂုံမိသစ် (ေြမာက်ပိုင်း) မိနယ်၊  (၃၂)ရပ်ကွက်၊  \nြပည်သာယာ (၁)လမ်း၊ အမှတ်-၆၅၉၊ ၂ ခန်းတွဲ RC (၆)ထပ်တိုက်၊ တိုက်ကိုမျက်ှာ \nမူလ င် ဘယ်ြခမ်း (ေြမညီထပ်)၊ ( ၁၇x၅၄ )ေပအကျယ်အဝန်းရှိ တိုက်ခန်းှင့် \nအကျိးခံစားခွင့်များအရပ်ရပ်တိုကို တရားဝင်ပိုင်ဆိုင်ပီးေရာင်းချပိုင်ခ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-14",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5531",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၂၊  ၂၀၂၆\nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nရန်ကုန်တိုင်းေဒသကီး၊ ေဒါပုံမိနယ်၊ ေဆးစက်ရပ်ကွက်၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nသခင်ြမ(၃)လမ်း [သခင်ြမလမ်း ှင့် သခင်ြမ(၃)လမ်းေထာင့်]၊ \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \nအမှတ်(၁၁၁)အေဆာက်အဦရှိ အကျယ်အဝန်း (၁၄.၆- ေပ x \n၄၈- ေပ) ရှိေသာ ပɥ မထပ် (၆)လ ာ (တိုက်မျက်ှာမူလ င် \n၄၈- ေပ) ရှိေသာ ပ"
+      "excerpt": "11\nwww.gnlm.com.mm\n16  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nFROM PAGE 10\nThe designation of the \nLoikala Protected Public \nForest will facilitate the \nconservation of native tree \nspecies growing in the area, \nincluding ironwood, Bur­\nmese lacquer tree, Thital, \nYong, Pyinma, Bonmeza, \nand Eugenia. It will also \nimprove local communi­\nties’ access to timber for \nagricultural use"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-14",
+      "issue_date": "2026-12-16",
+      "page": 12,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5705",
+      "status": "needs_review",
+      "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n15  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nINDIA'S wholesale price \nindex (WPI) eased to 11.92 \nper cent in November this \nyear, according to data re­\nleased by the federal Min­\nistry of Commerce and \nIndustry on Monday.\n\"All India WPI infla­\ntion moderated from 12.29 \nper cent in October 2026 \nto 11.92 per cent on year-\non-year (YoY) basis,\" reads \na stateme"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-16",
       "page": 11,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5702",
       "status": "needs_review",
       "excerpt": "12\n14   DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nECONOMY\nWORLD\nNEWS IN BRIEF\nBelgian government resigns after \nbudget talks fail\nBELGIAN Prime Minister Bart De Wever pulled the plug \non his governing coalition Saturday after failing to agree \na cost-cutting budget following months of wrangling.\nDespite earlier setting an end-of-year deadline for \na deal, the Flemish conservat"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-14",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5699",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n13  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE Cotton and Allied Fi­\nbre Crops Division under \nthe Agriculture Depart­\nment is leasing out 19 \ncotton ginning factories \nacross three regions for \nthe 2026-27 financial year, \nthe department said.\nThe factories up for \nlease are nine in Manda­\nlay Region, six in Mag­\nway Region and four in \nSagaing Region, with \nle"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-14",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5696",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n12  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE National Manage­\nment Degree College will \nlaunch a three-month \nCertificate in Digital Ad­\nvertising (CDA) course on \n21 December, its academic \naffairs department said.\nThe programme, fo­\ncusing on advertising cre­\native production skills, is \nopen to Myanmar citizens \nof any age who have passed \nthe matriculation"
     }
   ],
   "errors": []
