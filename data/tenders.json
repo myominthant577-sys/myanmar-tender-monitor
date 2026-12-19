@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-18T07:15:39.481038+00:00",
+  "updated_at": "2026-12-19T06:59:27.501842+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5943",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5942",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5940",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-18",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5937",
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-18",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-19",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5715",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5712",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-18",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5709",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,63 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
+      "page": 19,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၉၊   ၂၀၂၆\nတန့်ယန်း  ဒီဇင်ဘာ  ၁၈\nရှမ်းြပည်နယ်   စည်ပင်သာယာ \nေရးဝန်ကီးသည်  တာဝန်ရှိသူများ \nှင့်အတူ  ရှမ်းြပည်နယ်(ေြမာက် \nပိုင်း)         တန့်ယန်းမိနယ်၏ \nြမကန်သာပန်းြခံ  အဆင့်ြမင့်တင် \nြခင်းှင့် ပန်းြခံအေရှဘက် လူေန \nဆိုင်ခန်းများ   တည်ေဆာက်ရန် \nအတွက် တင်ဒါဖွင့်ေဖာက်စိစစ်ြခင်း \nအခမ်းအနားကို ဒီဇင်ဘာ  ၁၇ \nရက်  နံနက်ပိုင်းက  တက်ေရာက်ခဲ့ \nသည်။\nရှင်းလင်းတင်ြပ\nအခမ်းအနားတွင် ရှမ်းြပည်နယ် \nစ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 21,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၉၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nေနြပည်ေတာ်၊ ပုဗ သီရိမိ၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၉/ပုဗ သီရိအေနာက်ရပ်)၊ \nဝဏ ဒီပရပ်ကွက်မှ ေြမဧရိယာ(-)ဧကရှိ ေြမကွက်အမှတ်(ပ-၃၂၇၂၇)၏ ေြမချ \nပါမစ်(စလစ်)မူရင်း ေပျာက်ဆုံးသွားသြဖင့် ေြမကွက်အမည်ေပါက် ေဒ ေဌးေဌးရီ \nမှတ်ပုံတင်အမှတ်[၁၂/သလန(ိုင်)၀၁၆၃၉၃] အဖအမည် ဦးငိမ်းေမာင်မှ ေြမချ \nပါမစ်(စလစ်)မိတ မှန်ထုတ်ေပးပါရန် ေြမချပါမစ်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 23,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၉၊  ၂၀၂၆\nအစုရှယ်ယာလက်မှတ်ေပျာက်ဆုံးေကာင်း\nအစုရှယ်ယာလက်မှတ်ေပျာက်ဆုံးေကာင်း\nID NO.(6996) ပိုင်ရှင်အမည် ဦးဟိန်းလတ် ိုင်ငံသား\nစိစစ်ေရးကတ်ြပားအမှတ်[၁၂/ဗဟန(ိုင်)၀၇၉၁၇၈]၏ \nMTSH အစုရှယ်ယာလက်မှတ်မူရင်း (၁-၁၂-၂၀၁၇)ရက်ေန့ \nတွင် ေပျာက်ဆုံးသွားပါေကာင်း ေကညာအပ်ပါသည်။\nဦးဟိန်းလတ်\nဦးဟိန်းလတ်\nPh:၀၉-၂၅၀၈၆၃၇၈၃\nPh:၀၉-၂၅၀၈၆၃၇၈၃\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းေအးသာစံ \nမိနယ်၊  ရန်မျိးလုံရပ်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 25,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၉၊  ၂၀၂၆\nြငင်းချက်ထုတ်ရန်ဆင့်စာ\nြငင်းချက်ထုတ်ရန်ဆင့်စာ\n(တရားမကျင့်ထုံးဥပေဒအမိန့် ၅၊ နည်းဥပေဒ ၂၀) \n(တရားမကျင့်ထုံးဥပေဒအမိန့် ၅၊ နည်းဥပေဒ ၂၀) \nသဃ  န်းက န်းခိုင်တရားုံးေတာ်\nသဃ  န်းက န်းခိုင်တရားုံးေတာ်\n၂၀၂၆ ခုှစ်၊ တရားမကီးမ အမှတ် - ၂၂၄\n၂၀၂၆ ခုှစ်၊ တရားမကီးမ အမှတ် - ၂၂၄\nဧရာဝတီဘဏ် \nှင့်  \n၁။ ေဒ အိအိခိုင်\nအများှင့်သက်ဆိုင်ေသာ  \n \n၂။ ဦးမျိးမင်းသူ\nကုမ ဏီလီမိတက်  \n \n၃။ ဦးသီဟေမာ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၁၉၊  ၂၀၂၆\nအများသိေစရန်ေကညာချက်\nအများသိေစရန်ေကညာချက်\nဒဂုံမိသစ်(ေတာင်ပိုင်း)မိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်(၁၈)၊ ေြမကွက် \nအမှတ်(၉၃၉)၊ (ဝ.ဝ၅၅)ဧက၊ ေြမကွက်တည်ေနရာအမှတ်-၉၃၉၊ မိတ်လမ်း၊ \n၁၈-ရပ်ကွက်၊ ဒဂုံမိသစ်(ေတာင်ပိုင်း)မိနယ်၊ ဦးေအာင်ေကျာ် (T/RGN-004951) \nအမည်ေပါက်၊ ှစ်(၆၀)ေြမငှားဂရန်ေြမအား ဂရန်အမည်ေပါက် ဖခင်ြဖစ်သူ \nဦးေအာင်ေကျာ်သည် (၁၆-၇-၂၀၂၁)ရက်ေန့တွင်လည်းေကာင်း၊ မိခင်ြဖစ်သူ ေဒ "
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 28,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ    ၁၉၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည် \nမိနယ်၊ တမ ဝတီရပ်ကွက်၊ အကွက် \nအမှတ် (၄၆၆ မှ ၅၀၂)၊ ဦးပိုင် \nအမှတ်- ၄၉-က ခဲစင်းအလယ်ြခမ်း၊ \nအမရပူရ ကျံးလမ်းေြမာက်ဘက်၊ \n၈၄x၈၆ လမ်းကားရှိ ဂရန်ေြမကွက် \nအမည်ေပါက်သူ ဦးြမင့်ေဆွ [၉/\nမရတ (ိုင်) ၀၅၉၂၅၇]၏  အထူး \nကိုယ်စားလှယ်လ ဲစာ   အမှတ် \n(၇၃၅၅/၂၀၂၃)ြဖင့် လ ဲအပ်ြခင်း \nခံရသူ ဦးေမာင်ေဌး [၉/မရတ(ိုင်) \n၀၅၉၁၄၇]က ဂရန်စာချပ်တင်ြပ၍ \nခဲစ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
+      "page": 30,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၁၉၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊  ချမ်းေအးသာစံ \nမိနယ်၊ ရန်မျိးလုံရပ်ကွက်၊  \nအကွက်အမှတ်(၇၄၄)၊     ဦးပိုင် \nအမှတ်(၁၅)၊ ၃၂လမ်း၊ ၇၁x ၇၂ \nလမ်းကားရှိ  ေဒ ကျန်ေဟွလင့် \n(ခ)ခင်ခင်ေအး  အမည်ေပါက် \nဘိုးဘ ေြမကွက်အား  အေမွ \nဆက်ခံစာချပ်အမှတ် (၁၅၉၄/ \n၂၀၂၆)ြဖင့်  အေမွဆက်ခံခဲ့သူ  \nေဒ သိဂ   ေမာင်ေမာင် [၉/ခအဇ \n(ိုင်)၀၂၇၄၈၄]က အမ တွဲအမှတ် \n(၀၂၉၀/ဘ(ေြပာင်း) /၂၀၂၆-\n၂၀၂၇)ြဖင့် ဘိုးဘအမည်ေြပ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-19",
       "page": 23,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -77,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -85,7 +141,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -93,7 +149,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -101,7 +157,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 22,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
       "status": "needs_review",
@@ -109,7 +165,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
       "status": "needs_review",
@@ -117,51 +173,35 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
       "page": 26,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ    ၁၇၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ေအာင်ေြမသာစံမိနယ်၊ အှိပ်ေတာ်ရပ်ကွက်၊ အကွက် \nအမှတ်- ၄၆၊ ဦးပိုင်အမှတ်- ၇၅၊ ၁၉ လမ်း၊ ၅၈ D လမ်းရှိ  ေြမကွက်အား \nဂရန်အမ တွဲအမှတ် (၁၄၆၇/၂၀၁၀-၂၀၁၁)အရ ဦးခင်ေမာင်ေဌး မှတ်ပုံတင် \nအမှတ် [၉/မရမ(ိုင်) ၀၄၂၈၅၁]၊ ေဒ ခင်ှင်းေအး မှတ်ပုံတင်အမှတ် [၉/\nမရမ(ိုင်)၀၄၂၈၅၂] အမည်ေပါက်သို ေြမရာဇဝင် ၁-က မှတ်တမ်းတွင် \nအတည်ြပမှတ်သားေပးပါရန် ေဒ ခင်ှင်းေအး မှတ်"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-18",
-      "page": 26,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
+      "source": "gnlm",
+      "issue_date": "2026-12-19",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၆၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊  ြပည်ကီးတံခွန်မိနယ်၊ (ဈ)ရပ်ကွက်၊ အကွက်အမှတ်(ပပ-၅၅)၊ \nဦးပိုင်အမှတ်(၈)၊ ၅၇x၅၈လမ်းကား၊ ၁၃၃x၁၄၄လမ်းကားရှိ ဦးကိုကိုေလး \nအမည်ေပါက်ဂရန်ေြမကွက်အား တရားလို ေဒ ခင်ချိဦးက တရားပိင် ဦးကိုကိုေလး \n(၎င်း၏ SPရရှိသူ ေဒ နီနီဝင်း)အေပ  မှတ်ပုံတင်အေရာင်းအဝယ်စာချပ်ချပ်ေပး\nေစလိုမ ြဖင့် ြပည်ကီးတံခွန်မိနယ် တရားုံးေတာ်၊ တရားမကီးမ အမှတ်(၂၅၇/ \n၂၀၂"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-18",
-      "page": 28,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၆၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ အမရပူရ \nမိနယ်၊ နတ်ေရကန်ရပ်ကွက်၊ \nအကွက်အမှတ်  (၅၈၈-ဂ/E)၊ \nဦးပိုင်အမှတ်(၂၅) ၆၇ လမ်း \nအေနာက်ဘက်၊ ၁၄၆(E)လမ်း \nေတာင်ဘက်ရှိ ဂရန်ေြမကွက် \nအမည်ေပါက်သူ ေဒ သီတာထွန်း \n၏ (SP ရရှိသူ ေဒ လ င်လ င်ေအး) \nထံမှ မှတ်ပုံတင်အေရာင်းအဝယ် \nစာချပ်အမှတ်(၁၁၇/၂၀၂၆) ြဖင့် \nဝယ်ယူခဲ့သူ  ေဒ ှင်းေဝိုင်[၉/\nမဟမ(ိုင်)၀၄၃၁၂၈] က အမ တွဲ \nအမှတ် (၃၉၆၁/၂၀၂၆-၂၀၂၇) \nြဖင့်အမည"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-18",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5541",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၁၆၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ မဟာေအာင်ေြမ \nမိနယ်၊ မဟာေအာင်ေြမအေနာက် \nရပ်ကွက်၊    အကွက်အမှတ်(၅၂၇)၊ \nဦးပိုင်အမှတ်   (၄၆-င+၆၂-ဃ+ \n၅၈+၅၉) အတွင်းမှ(၄၆-င+၆၂-ဃ \n+၅၉) ခဲစင်း၊ ၈၂လမ်း၊ ၃၈x၃၉လမ်း \nကားရှိ ဘိုးဘေြမကွက်အမည် \nေပါက်သူ    ေဒ ခင်ခင်ေထွး(ခ)\nခင်ခင်ေလး[၉/မရတ(ိုင်)၀၅၅၃၇၇]\nကအမ တွဲအမှတ်  (၀၂၈၄/ဘ(ခွဲ)/ \n၂၀၂၆-၂၀၂၇)ြဖင့် ဘိုးဘ၊ ဦးပိုင်ခွဲ \nေလ ာက်ထားလာပါသည်။ ကန့်ကွက် \nလိုပါ"
+      "excerpt": "7\nwww.gnlm.com.mm\n19  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nDEPUTY Minister for \nCooperatives and Rural \nDevelopment U Thaik \nSoe, accompanied by \nmembers of the Chin \nState Rehabilitation and \nReconstruction Commit­\ntee, met religious leaders, \nelders and district- and \ntownship-level depart­\nmental staff at the Gen­\neral Administration De­\npartment office in Tiddim, \nChin Stat"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-18",
+      "issue_date": "2026-12-19",
+      "page": 10,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
+      "status": "needs_review",
+      "excerpt": "11\nwww.gnlm.com.mm\n19  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE wholesale reference price \nfor palm oil in the Yangon mar­\nket remains unchanged for a \nfourth consecutive week at \nK7,330 per viss through 24 De­\ncember, the Supervisory Com­\nmittee on Edible Oil Import and \nDistribution said.\nThe committee, which \noperates under the Ministry \nof Commerce, sets the weekly \nbenchmar"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-19",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5712",
       "status": "needs_review",
       "excerpt": "7\nwww.gnlm.com.mm\n17  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nUS$\nChinese yuan\nThai baht\nIndian rupee\nExchange rates\n3,650.00~3671.00\n557.00~558.70\n124.90~125.70\n43.60\nTrading amount in the market\n8,319,006.39\n4,062,790.50\n29,245,620.42\nTrading Amount and Forex Rate in the Market on \n16 December 2026\nTHE PyinOoLwin Town­\nship Development Com­\nmittee, which operates \nunder the Mand"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-18",
-      "page": 10,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5709",
-      "status": "needs_review",
-      "excerpt": "11\nwww.gnlm.com.mm\n16  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nFROM PAGE 10\nThe designation of the \nLoikala Protected Public \nForest will facilitate the \nconservation of native tree \nspecies growing in the area, \nincluding ironwood, Bur­\nmese lacquer tree, Thital, \nYong, Pyinma, Bonmeza, \nand Eugenia. It will also \nimprove local communi­\nties’ access to timber for \nagricultural use"
     }
   ],
   "errors": []
