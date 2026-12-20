@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-19T06:59:27.501842+00:00",
+  "updated_at": "2026-12-20T07:07:01.796109+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5948",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5943",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5942",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-19",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5940",
+      "source": "km",
+      "issue_date": "2026-12-20",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5550",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-19",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-20",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5721",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5715",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-19",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5712",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,23 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
+      "page": 29,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5550",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၂၀၊  ၂၀၂၆\nသိပ ံှင့်နည်းပညာဝန်ကီးဌာန \nသိပ ံှင့်နည်းပညာဝန်ကီးဌာန \nအဆင့်ြမင့်သိပ ံှင့်နည်းပညာဦးစီးဌာန\nအဆင့်ြမင့်သိပ ံှင့်နည်းပညာဦးစီးဌာန\n၂၀၂၆-၂ဝ၂၇ ဘ  ာေရးှစ်၊ အေထွေထွပိုလ ံရန်ပုံေငွ( GRF) ြဖင့် \n၂၀၂၆-၂ဝ၂၇ ဘ  ာေရးှစ်၊ အေထွေထွပိုလ ံရန်ပုံေငွ( GRF) ြဖင့် \nေဆာင်ရွက်မည့် အကီးစားြပင်ဆင်ြခင်းလုပ်ငန်း (၁) ခုအတွက် \nေဆာင်ရွက်မည့် အကီးစားြပင်ဆင်ြခင်းလုပ်ငန်း (၁) ခုအတွက် \nအိတ်ဖွင့်တင်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-20",
+      "page": 30,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5550",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၂၀၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ မဟာေအာင်ေြမမိနယ်၊ စိန်ပန်းရပ်ကွက်၊ အကွက်အမှတ်- \n၃၆၀၊ ဦးပိုင်အမှတ်-၉ခဲစင်းေတာင်ြခမ်း/မဟာစည်လမ်းမျက်ှာြပ၊ ၄၀x၄၁ \nလမ်းကားရှိ ေဒ ြမသန်း၊ ဦးဘိုသန်း အမည်ေပါက် ဘိုးဘေြမကွက်အား တရားမကီးမ \nအမှတ်(၉/၂၀၁၂)၊ တရားမဇာရီမ အမှတ်(၁၁၁/၂၀၁၄)ှင့် တရားမပုံစံ(၁၀၆) \nတိုအရ ပိုင်ဆိုင်ခဲ့ေသာ ခင်ပွန်း ဦးဘိုသန်း ကွယ်လွန်၍ ကျန်ရစ်သူဇနီး ေဒ ဆွန်မင်း \n(ခ)ေဒ ပ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-20",
       "page": 19,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -77,7 +93,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 21,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -85,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 23,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -93,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -101,7 +117,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -109,7 +125,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -117,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5548",
       "status": "needs_review",
@@ -125,7 +141,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 23,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -133,7 +149,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -141,7 +157,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
@@ -149,39 +165,15 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5546",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ  ၁၈၊  ၂၀၂၆\nြငင်းချက်ထုတ်ရန်ဆင့်စာ \nြငင်းချက်ထုတ်ရန်ဆင့်စာ \n(တရားမကျင့်ထုံးဥပေဒအမိန့်-၅၊ နည်းဥပေဒ-၂၀) \n(တရားမကျင့်ထုံးဥပေဒအမိန့်-၅၊ နည်းဥပေဒ-၂၀) \n ပုဇွန်ေတာင်မိနယ်တရားုံးေတာ်၌ \n ပုဇွန်ေတာင်မိနယ်တရားုံးေတာ်၌ \n၂၀၂၆ - ခုှစ်၊ တရားမကီးမ အမှတ် - ၅\n၂၀၂၆ - ခုှစ်၊ တရားမကီးမ အမှတ် - ၅\n၁။ ေဒ ေအးစ ီေမာင်  \nှင့် \n၁။ ဦးဝင်းလွင်\n၁။ ေဒ ေအးစ ီေမာင်  \nှင့် \n၁။ ဦးဝင်းလွင်\n   (၎င်း၏အခွင့်"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-19",
-      "page": 22,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၁၇၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း \nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း \nရန်ကုန်တိုင်းေဒသကီး၊ သာေကတမိနယ်၊ ၂/ေတာင်ရပ်ကွက်၊\nြမင်ေတာ်သာလမ်း၊ တိုက်အမှတ်-၇၀၄၊ ၇-လ ာ(ဝဲဘက်ြခမ်း)ဟုေခ တွင်ေသာ \nအကျယ်အဝန်း ေပ(၁၉x၅၄)ရှိ ဓာတ်ေလှကားပါဝင်ေသာ တိုက်ခန်း၏ \nအကျိးခံစားခွင့်အရပ်ရပ်အား တရားဝင်လက်ဝယ်ထားရှိကာ လ ဲေြပာင်း \nေရာင်းချပိုင်ခွင့်ရှိေကာင်း ဝန်ခံသူ ဦးေကျာ်သူသိန်း[၃/ဖပ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-19",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၁၇၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည်မိနယ်၊ ထွန်တုံးရပ်ကွက်၊ \nအကွက်အမှတ်-H၊ ဦးပိုင်အမှတ်-၁၂၆၊ ၅၆လမ်း၊ ၁၀၉x၁၁၀လမ်းကား \nရှိ ဂရန်ေြမကွက်အမည်ေပါက်သူ  ေဒ ခင်ွယ်ဦး[၁/မကန(ြပ) \n၀၀၀၃၉၁] က ဂရန်စာချပ်တင်ြပ၍  မှတ်ပုံတင်အေရာင်းအဝယ်စာချပ် \nချပ်ဆိုရန်အတွက် ေြမပုံေြမရာဇဝင် ေရးကူးခွင့်ြပပါရန် ေလ ာက် \nထားလာပါသည်။  ကန့်ကွက်လိုပါက ခိုင်လုံေသာအေထာက်အထားများ၊  \nမှတ်ပုံတင်စာချ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-19",
-      "page": 26,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5543",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၁၇၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ေအာင်ေြမသာစံမိနယ်၊ အှိပ်ေတာ်ရပ်ကွက်၊ အကွက် \nအမှတ်- ၄၆၊ ဦးပိုင်အမှတ်- ၇၅၊ ၁၉ လမ်း၊ ၅၈ D လမ်းရှိ  ေြမကွက်အား \nဂရန်အမ တွဲအမှတ် (၁၄၆၇/၂၀၁၀-၂၀၁၁)အရ ဦးခင်ေမာင်ေဌး မှတ်ပုံတင် \nအမှတ် [၉/မရမ(ိုင်) ၀၄၂၈၅၁]၊ ေဒ ခင်ှင်းေအး မှတ်ပုံတင်အမှတ် [၉/\nမရမ(ိုင်)၀၄၂၈၅၂] အမည်ေပါက်သို ေြမရာဇဝင် ၁-က မှတ်တမ်းတွင် \nအတည်ြပမှတ်သားေပးပါရန် ေဒ ခင်ှင်းေအး မှတ်"
-    },
-    {
       "source": "gnlm",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
       "status": "needs_review",
@@ -189,19 +181,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "page": 10,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5718",
       "status": "needs_review",
       "excerpt": "11\nwww.gnlm.com.mm\n19  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE wholesale reference price \nfor palm oil in the Yangon mar­\nket remains unchanged for a \nfourth consecutive week at \nK7,330 per viss through 24 De­\ncember, the Supervisory Com­\nmittee on Edible Oil Import and \nDistribution said.\nThe committee, which \noperates under the Ministry \nof Commerce, sets the weekly \nbenchmar"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-19",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5712",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n17  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nUS$\nChinese yuan\nThai baht\nIndian rupee\nExchange rates\n3,650.00~3671.00\n557.00~558.70\n124.90~125.70\n43.60\nTrading amount in the market\n8,319,006.39\n4,062,790.50\n29,245,620.42\nTrading Amount and Forex Rate in the Market on \n16 December 2026\nTHE PyinOoLwin Town­\nship Development Com­\nmittee, which operates \nunder the Mand"
     }
   ],
   "errors": []
