@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-25T08:08:12.246542+00:00",
+  "updated_at": "2026-12-26T07:49:35.604397+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5963",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5962",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5960",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-25",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5958",
+      "source": "km",
+      "issue_date": "2026-12-26",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-25",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5556",
-      "pages": 32,
-      "status": "date_unverified"
-    },
-    {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5733",
       "pages": 15,
       "status": "date_unverified"
@@ -69,7 +69,23 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၂၆၊  ၂၀၂၆\nကန့်ကွက်ိုင်ပါေကာင်း အများသိေစရန် ေကညာြခင်း\nကန့်ကွက်ိုင်ပါေကာင်း အများသိေစရန် ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ ပန်းဘဲတန်းမိနယ်၊ (၁)ရပ်ကွက်၊ ၂၆-လမ်း၊ အမှတ်(၅၈)၊ \nတတိယထပ်/၄-လ ာ(တိုက်ဘက်သိုမျက်ှာမူလ င်-ယာဘက်)၊ အကျယ်အဝန်း (၁၂၁\n၂ ေပx \n၄၀ ေပ)ရှိ တိုက်ခန်းှင့် အကျိးခံစားခွင့်အရပ်ရပ်အားလုံးတိုသည် ဒါဝတ်မိုဟာမက် \nဘာဖာတီယား (ကွယ်လွန်) [၁၂/ပဘတ(ိုင်)၀၂၃၅၀၂]ပိုင်ဆိုင်ေသာ တိုက်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-26",
+      "page": 29,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၂၆၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nသာေကတမိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်-၄/ေြမာက်၊ ေြမကွက် \nအမှတ်-၇၇/ခ၊ ဧရိယာ(၂၀x၆၀)ေပ၊ ေြမကွက်တည်ေနရာအမှတ်(၇၇/ခ)၊ မိမ \n(၁၄)လမ်း၊ ၄/ေြမာက်ရပ်ကွက်၊ သာေကတမိနယ်၊ ဦးလှတင်[၁၂/သကတ(ိုင်) \n၀၀၉၇၃၄]အမည်ေပါက် ှစ်(၆၀)ေြမငှားဂရန်ေြမအား အမည်ေပါက် ဦးလှတင် \n(ဖခင်)ှင့် ေဒ ေအးမိင်(မိခင်)တို ကွယ်လွန်သြဖင့် သမီးြဖစ်သူ ေဒ ြမင့်ြမင့်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-26",
       "page": 19,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -77,7 +93,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -85,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -93,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -101,7 +117,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 22,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "status": "needs_review",
@@ -109,7 +125,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "status": "needs_review",
@@ -117,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 26,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "status": "needs_review",
@@ -125,7 +141,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "status": "needs_review",
@@ -133,39 +149,15 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ    ၂၄၊   ၂၀၂၆\nအများသိေစရန်ေကညာြခင်း\nအများသိေစရန်ေကညာြခင်း\nက ်ုပ်၏မိတ်ေဆွြဖစ်သူ ဦးေကျာ်ေဝယံဟိန်း [၁၂/မဘန(ိုင်) ၁၇၆၃၀၄]၏ \nလ ဲအပ် န်ကားချက်အရ ေအာက်ပါအတိုင်း အများသိေစရန် ေကညာအပ် \nပါသည်-\nရန်ကုန်တိုင်းေဒသကီး၊ မရမ်းကုန်းခိုင်၊ လ င်မိနယ်၊ ေယာဂီေကျာင်း \nလမ်း၊ (၉)ရပ်ကွက်၊ အမှတ် (၁၅၅)တွင်တည်ရှိသည့် My Love အမည်ြဖင့် \nဟိုတယ်လုပ်ငန်းကို ေဒ ေအးေအးေအာင်အမည်ှင့် လုပ်ငန်းေဆာင် ရွက်ရန်ခွင"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-25",
-      "page": 21,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5556",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၂၃၊   ၂၀၂၆\nဖခင်အမည်မှန်\nဖခင်အမည်မှန်\nသာေကတမိနယ်၊ အထက \n(၂) စက်၊  စိုက်/ေမွးေကျာင်း \nGrade (12)  စိုက်ပျိးေရးတွင် \nပညာသင်ကားေနေသာ ေမာင်ရဲ \nရင့်ဖိး၏ ဖခင်အမည်မှန်မှာ \nဦးကည်ိုင်ဦး [၁၂/ဗတထ (ိုင်) \n၀၄၉၆၅၀] ြဖစ်ပါေကာင်း။\nအမည်(၂)မျိးြဖင့် \nအမည်(၂)မျိးြဖင့် \nလူတစ်ဦးတည်း \nလူတစ်ဦးတည်း \nြဖစ်ေကာင်း\nြဖစ်ေကာင်း\nက န်မ ေဒ ေအးချမ်းေမ [၁၂/\nလယန(ိုင်)၀၀၈၇၃၄]၏ ဖခင် \nအမည်မှာ ဦးေဖာေစာအာမက် \nှ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-25",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5556",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၃၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ အမရပူရမိနယ်၊ \nေလးစုရပ်ကွက်၊  အကွက်အမှတ် \n(၅၉၉)၊ ဦးပိုင်အမှတ်(၁၅-ခ)ခဲစင်း၊ \nစစ်-မန်းကားလမ်း၊ ေမာင်းတန်းလမ်း \nေြမာက်ဘက်၊ ေဆာင်းဒါးယက န်း \nေကျာင်းအနီးရှိ  ဂရန်ေြမကွက် \nအမည်ေပါက်သူ  ေဒ ခင်ဝင်းထံမှ \nမှတ်ပုံတင်အေရာင်းအဝယ်စာချပ် \nအမှတ်(၉၀/၂၀၂၅)ြဖင့် ဝယ်ယူခဲ့သူ \nေဒ ေရɫ ေမ  [၁၃/လရန(ိုင်) ၀၂၀၉၇၃]\nက အမ တွဲအ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-25",
-      "page": 27,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5556",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၃၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \n  \nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်အစိုးရ \nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်အစိုးရ \nကျန်းမာေရးဝန်ကီးဌာန \nကျန်းမာေရးဝန်ကီးဌာန \nကုသေရးဦးစီးဌာန \nကုသေရးဦးစီးဌာန \nရန်ကုန်ြပည်သူ့ေဆးုံကီး\nရန်ကုန်ြပည်သူ့ေဆးုံကီး\nေဆးုံအုပ်ကီးုံး \nေဆးုံအုပ်ကီးုံး \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း\n၁။ (၂၀၂၆-၂၀၂၇) ဘ  ာေရးှစ်တွင် ရန်ကုန်ြပည်သူ့ေဆ"
-    },
-    {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 6,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
       "status": "needs_review",
@@ -173,7 +165,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 9,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
       "status": "needs_review",
@@ -181,7 +173,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
       "status": "needs_review",
@@ -189,7 +181,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-25",
+      "issue_date": "2026-12-26",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5733",
       "status": "needs_review",
