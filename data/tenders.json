@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-26T07:49:35.604397+00:00",
+  "updated_at": "2026-12-27T07:48:14.082484+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5967",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-27",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5963",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5962",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-26",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5960",
+      "source": "km",
+      "issue_date": "2026-12-27",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5564",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-27",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5742",
+      "pages": 15,
+      "status": "date_unverified"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-27",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-26",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-26",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5733",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,15 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
+      "page": 30,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5564",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ    ၂၇၊   ၂၀၂၆\nယာ်မှတ်ပုံတင်စာအုပ် \nယာ်မှတ်ပုံတင်စာအုပ် \nမိတ ေလ ာက်ထားြခင်း\nမိတ ေလ ာက်ထားြခင်း\nယာ်အမှတ်- 76W/55126၊  အမျိး \nအမည်- SHAYAN-125၊ အမျိးအစား- \nM/C   ယာ်လက်ဝယ်ရှိသူ   အမည် \nBeautiful Road Co.,Ltd  မှ ယာ် \nမှတ်ပုံတင်စာအုပ် (ကမ-၃) ေပျာက် \nဆုံး၍  မိတ ထုတ်ေပးပါရန် ေလ ာက် \nထားလာပါသည်။ ကန့်ကွက်လိုပါက   \nခိုင်လုံေသာ အေထာက်အထားများ \nြဖင့် ေကာ်ြငာသည့်ရက်မှ    (၃၀)ရက် \nအတွင"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-27",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
       "status": "needs_review",
@@ -77,7 +85,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
       "status": "needs_review",
@@ -85,7 +93,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 19,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -93,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -101,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
@@ -109,55 +117,39 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5560",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ    ၂၅၊   ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်မိနယ်၊ Star City\nStar City ကယ်စင်အိမ်ရာ \nမိေတာ်စီမံကိန်း၊ သံလွင်ရိပ်မွန်အိမ်ရာ အတွင်းရှိ ဇုန်(Star City\nStar City)၊ တိုက်အမှတ် \n(A-4\nA-4)၊ (၉)လ ာ၊ အခန်းအမှတ်(၉၀၆)၊ (၉၀၅)စတုရန်းေပအကျယ်ရှိ Star City \nStar City \n(2 Bed Room)\n(2 Bed Room) ကွန်ဒိုတိုက်ခန်းှင့်ပတ်သက်ေသာ အကျိးခံစားခွ"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "page": 22,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
+      "source": "gnlm",
+      "issue_date": "2026-12-27",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၄၊  ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊  ြပည်ကီးတံခွန် \nမိနယ်၊ (ည)ရပ်ကွက်၊ အကွက် \nအမှတ်(လလ-၃၃)၊ ဦးပိုင်အမှတ် \n(၇၁+၇၂)အတွင်းမှ (၇၁)ခဲစင်း၊ \n၅၃x၅၄ ကား၊  ၁၃၉x၁၄၀ လမ်း \nကားရှိ  ဂရန်ေြမကွက်အမည် \nေပါက်သူ ဦးကံသိန်းထံမှ မှတ်ပုံတင်  \nအေရာင်းအဝယ်စာချပ်အမှတ် \n(၁၅၁၄/၂၀၂၆) ြဖင့်  ဝယ်ယူခဲ့သူ \nဦးမျိးသက်ိုင်  [၅/ငဇန(ိုင်) \n၀၅၅၀၉၅]က   အမ တွဲအမှတ် \n(၄၁၂၉/၂၀၂၆-၂၀၂၇) ြဖင့် ဦးပိုင်ခွဲ၊ \nအမည်ေ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၄၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n  \nြပင်ဆင်ဖတ် ပါရန်\nြပင်ဆင်ဖတ် ပါရန်\n(၂၂-၁၂-၂၀၂၆)ရက်စွဲပါ ေကးမုံသတင်းစာ၏ စာမျက်ှာ(၂၃)ပါ \nြငင်းချက်ထုတ်ရန်သမ န်စာတွင် ေဖာ်ြပထားေသာ သဃ  န်းက န်းခိုင်တရား\nုံးေတာ်၊ ၂၀၂၅ ခုှစ်၊ တရားမကီးမ အမှတ်-၃၂၆ အစား ဒဂုံမိသစ်ခိုင် \nတရားုံးေတာ်၊ ၂၀၂၆ ခုှစ်၊ တရားမကီးမ အမှတ်-၂၇၆ ဟု ြပင်ဆင်ဖတ် \nပါရန်။\nယ်ေကျးမ ၊ ဟိုတယ်ှင့် \nယ်ေကျးမ ၊ ဟိုတယ်ှင့် \nခရီးသ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "page": 26,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၄၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်းေကညာြခင်း\nေနြပည်ေတာ်၊ ပုဗ သီရိမိ၊ ေြမတိုင်းရပ်ကွက်အမှတ်-၁၅/တပင်ေရɫ ထီးရပ်၊ တပင်ေရɫ ထီးရပ်ကွက်ရှိ တက \nေအာင်ေအာင်ဝင်း (ကိုယ်ပိုင်အမှတ်-၇၆၄၇၅၄) မှတ်ပုံတင်အမှတ် [၁၄/ဘကလ(ိုင်)၀၁၁၃၁၀] အဖအမည် ဦးြမဝင်း \nအမည်ေပါက် ပါမစ်ေြမကွက်အမှတ်(ပစ(C)၄၃၀၄) အမည်ေပါက်(ကွယ်လွန်)၏ တရားဝင်အေမွခံဇနီးြဖစ်သူ \nေဒ တင်တင်ဝင်း မှတ်ပုံတင်အမှတ် [၁၂/ကတတ(ိုင်"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၄၊  ၂၀၂၆\nြပည်ေထာင်စုနယ်ေြမ၊ ေနြပည်ေတာ်\nြပည်ေထာင်စုနယ်ေြမ၊ ေနြပည်ေတာ်\nလမ်းဦးစီးဌာန၊ ကီးကပ်ေရးအဖွဲ \nလမ်းဦးစီးဌာန၊ ကီးကပ်ေရးအဖွဲ \n(တံတားတည်ေဆာက်ေရး/ေနြပည်ေတာ်) \n(တံတားတည်ေဆာက်ေရး/ေနြပည်ေတာ်) \nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း (၅/၂၀၂၆-၂၀၂၇)\nအိတ်ဖွင့်တင်ဒါေခ ယူြခင်း (၅/၂၀၂၆-၂၀၂၇)\n၁။ \nြပည်ေထာင်စုနယ်ေြမ၊ ေနြပည်ေတာ်အတွင်း လမ်းဦးစီးဌာန၊ ကီးကပ် \nေရးအဖွဲ (တံတားတည်ေဆာက်ေရး/ေနြပည်ေတာ်)မှ ဥတ ရခိုင"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-26",
-      "page": 30,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5558",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ    ၂၄၊   ၂၀၂၆\nအများသိေစရန်ေကညာြခင်း\nအများသိေစရန်ေကညာြခင်း\nက ်ုပ်၏မိတ်ေဆွြဖစ်သူ ဦးေကျာ်ေဝယံဟိန်း [၁၂/မဘန(ိုင်) ၁၇၆၃၀၄]၏ \nလ ဲအပ် န်ကားချက်အရ ေအာက်ပါအတိုင်း အများသိေစရန် ေကညာအပ် \nပါသည်-\nရန်ကုန်တိုင်းေဒသကီး၊ မရမ်းကုန်းခိုင်၊ လ င်မိနယ်၊ ေယာဂီေကျာင်း \nလမ်း၊ (၉)ရပ်ကွက်၊ အမှတ် (၁၅၅)တွင်တည်ရှိသည့် My Love အမည်ြဖင့် \nဟိုတယ်လုပ်ငန်းကို ေဒ ေအးေအးေအာင်အမည်ှင့် လုပ်ငန်းေဆာင် ရွက်ရန်ခွင"
+      "excerpt": "7\nwww.gnlm.com.mm\n27  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nPwintbyu’s banana growers enjoy profitable \nharvests, favourable market prices\nGROWERS in Pwintbyu \nTownship, Magway Re­\ngion, say that banana cul­\ntivation has been success­\nful and is generating good \nreturns due to favourable \nmarket prices.\n“With reliable access \nto irrigation water in our \nregion, our banana plan­"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
+      "page": 8,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
+      "status": "needs_review",
+      "excerpt": "BOOKRACK\n8\n9\nwww.gnlm.com.mm\n27   DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nPOEM\nIT is human nature to cling stub­\nbornly to the certainty of our own \nperspectives. So often, we fall \ninto the quiet pride of thinking, \n“In this house, I am the elder. I \nam the head of this household; \neverything I say and do is right.” \nYet, shouldn’t we pause from \ntime to time and gently question \nwhether t"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-27",
+      "page": 7,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5742",
+      "status": "needs_review",
+      "excerpt": "7\nwww.gnlm.com.mm\n26  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nFISHERIES Department \nunder the Ministry of Ag­\nriculture, Livestock and \nIrrigation will auction \nmachinery and equip­\nment seized from fishing \nand fish-transport vessels \nin nine lots on 13 January, \n2027, the tender commit­\ntee said.\nThe equipment, con­\nfiscated as public property \nby the department, will be \nsold o"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-27",
       "page": 6,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
       "status": "needs_review",
@@ -165,27 +157,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-26",
+      "issue_date": "2026-12-27",
       "page": 9,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5739",
       "status": "needs_review",
       "excerpt": "10\n25  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nIN  accordance with the duties and functions of Sec­\ntion 5, Article b and the vested mandate of Section 33, \nArticle (b) of the Law on Standardization, the National \nStandards Council endorses the following revised ver­\nsions of 10 standards that have been endorsed by the \nNational Standards Council with the order numbers \n34/"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-26",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5736",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n24  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTHE Shwe Padauk Fish \nMarket in Hline Township, \nYangon Region, a major \nhub for the distribution of \naquatic products across \nYangon and other parts of \nthe country, has reported \nincreased sales of fish and \nprawns for grilling ahead \nof the Nadaw Full Moon \nDay, Christmas and the \nNew Year.\nAlthough trading at \nthe m"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-26",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5733",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n23  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nUS$\nChinese yuan\nThai baht\nIndian rupee\nExchange rates\n3,665.10~3,671.00\n558.00~558.70\n125.50~125.70\n43.60\nTrading amount in the market\n13,526,208.96\n56,553,019.93\n38,205,765.81\nTrading Amount and Forex Rate in the Market on 22 December 2026\nOCTANE prices in Myan­\nmar edged higher for the \nweek ending 24 Decem­\nber, whi"
     }
   ],
   "errors": []
