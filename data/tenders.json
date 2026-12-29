@@ -1,66 +1,66 @@
 {
-  "updated_at": "2026-12-28T08:52:39.968735+00:00",
+  "updated_at": "2026-12-29T08:51:02.921186+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5972",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5969",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5967",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2026-12-28",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5963",
+      "source": "km",
+      "issue_date": "2026-12-29",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5566",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5564",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-28",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2026-12-29",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5747",
       "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-28",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5742",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,47 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
+      "page": 22,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၂၉၊  ၂၀၂၆\nတစ်ဦးတည်း\nတစ်ဦးတည်း\nြဖစ်ပါေကာင်း\nြဖစ်ပါေကာင်း\nရန်ကုန်အေရှပိုင်းတက သိုလ် \nတွင် ဥပေဒအထူးြပြဖင့် စတုတ ှစ် \nေအာင်ြမင်ခဲ့ေသာ ဦးေစာကမာေစး \n၏သမီး မေနာ်ေအမိုရ်ဇင်ှင့် မေအမိုရ် \nဇင်  [၁၂/ဗဟန(ိုင်)၁၀၇၆၅၅]မှာ \nတစ်ဦးတည်းြဖစ်ပါေကာင်း။\nမေနာ်ေအမိုရ်ဇင်ှင့် မေအမိုရ်ဇင်\nမေနာ်ေအမိုရ်ဇင်ှင့် မေအမိုရ်ဇင်\nတစ်ဦးတည်း\nတစ်ဦးတည်း\nြဖစ်ပါေကာင်း\nြဖစ်ပါေကာင်း\nရန်ကုန်တိုင်းေဒသကီး၊ မဂ  လာ \nေတာင"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-29",
+      "page": 25,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၂၉၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်မိနယ်၊ ကျိက်ေခါက်ဘုရားလမ်း၊ Star \nCity၊ Two Bed Room Unit Type (905 sq/ft)၊ တိုက်အမှတ် (A/4)၊ (၈)လ ာ၊ \nအခန်းအမှတ် (၈၂၂)ှင့်တကွ ေရ၊ မီး၊ မီတာအပါအဝင် အကျိးခံစားခွင့်အရပ်ရပ် \nအားလုံးကို ဦးေကျာ်ေအာင်စိုး[၁၂/ကမရ(ိုင်)ဝ၁၃၉၈ဝ]+ ေဒ ခင်နီလာ[၁၃/\nတကန(ိုင်)၁၃၀ဝ၇၂]တိ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-29",
+      "page": 26,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ  ၂၉၊  ၂၀၂၆\nကန့်ကွက်ိုင်ပါေကာင်းအများသိေစရန်ေကညာြခင်း\nကန့်ကွက်ိုင်ပါေကာင်းအများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ သန်လျင်ခိုင်၊ သန်လျင်မိနယ်၊ ေအာင်ချမ်းသာ(၃)ရပ်ကွက်၊ ပေဒသရာဇာလမ်းသွယ်၊ \nအကွက်အမှတ်(၂၅)၊ ဗိုလ်ချပ်ေရနံစက်ကွက်၊ ဦးပိုင်အမှတ်(၂၄/က)ဟုေခ တွင်ေသာ အကျယ်အဝန်း အလျား(၂ဝ)ေပx အနံ \n(၆ဝ)ေပ၊ လန(၃၉)ရပီး ဦးဘတင် အမည်ေပါက် ေြမကွက်ှင့်ယင်း ေြမကွက်ေပ ရှိ အကျိးခံစားခွင့်အရပ်ရပ်အာ"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-29",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၂၉၊  ၂၀၂၆\nလ ပ်စစ်ှင့်စွမ်းအင်ဝန်ကီးဌာန\nလ ပ်စစ်ှင့်စွမ်းအင်ဝန်ကီးဌာန\n(အိတ်ဖွင့်တင်ဒါေခ ယူြခင်း) \n(အိတ်ဖွင့်တင်ဒါေခ ယူြခင်း) \n(၃၈/၂၀၂၆-၂၀၂၇)\n(၃၈/၂၀၂၆-၂၀၂၇)\n၁။  \nြမန်မာ့ေရနံှင့်သဘာ၀ဓာတ်ေငွလုပ်ငန်းအတွက် ေအာက်ေဖာ်ြပပါ တည်ေဆာက်ေရးလုပ်ငန်းအား ြမန်မာကျပ်ေငွြဖင့် \nေဆာင်ရွက်လိုပါသည်-\n \nစ်  တင်ဒါအမှတ်   \nပစ ည်းအမျိးအမည်  \n \n \nမှတ်ချက်\nစ်  တင်ဒါအမှတ်   \nပစ ည်းအမျိးအမည်  \n \n \nမှတ်ချက်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-29",
+      "page": 28,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5571",
+      "status": "needs_review",
+      "excerpt": "ဒီဇင်ဘာ   ၂၉၊   ၂၀၂၆\nအများသိေစရန်ေကညာြခင်း\nအများသိေစရန်ေကညာြခင်း\nေဒ ချိချိြမ[၁၂/ဗဟန(ိုင်) ဝ၇ဝ၆၃၁]၊ ဦးသန်းထွတ်တင်[၁၂/ဒဂန(ိုင်)\nဝ၁၉၄၂၆]၊ ေဒ ချိချိေအာင်[၁၂/မရက(ိုင်)၀၈၁ဝ၅၅]၊ ေဒ သက်နီသိန်း[၁၂/\nမရက(ိုင်)၁ဝ၈၄၆၅]တို၏  န်ကားချက်အရ ေအာက်ပါအတိုင်း ေကညာအပ် \nပါသည်-\nရန်ကုန်တိုင်းေဒသကီး၊ ပန်းဘဲတန်းမိနယ်၊ (၁)ရပ်ကွက်၊ ကုန်ေဈးတန်း \nလမ်း၊ အမှတ်(၁၄၇-၁၄၉၊ ၁၄၁-၁၄၅၊ ၁၅၃-၁၅၅)ဟုေခ တွင်ေသာ ေြမကွက်"
+    },
+    {
+      "source": "km",
+      "issue_date": "2026-12-29",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5566",
       "status": "needs_review",
@@ -77,31 +117,39 @@
     },
     {
       "source": "km",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5564",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ    ၂၇၊   ၂၀၂၆\nယာ်မှတ်ပုံတင်စာအုပ် \nယာ်မှတ်ပုံတင်စာအုပ် \nမိတ ေလ ာက်ထားြခင်း\nမိတ ေလ ာက်ထားြခင်း\nယာ်အမှတ်- 76W/55126၊  အမျိး \nအမည်- SHAYAN-125၊ အမျိးအစား- \nM/C   ယာ်လက်ဝယ်ရှိသူ   အမည် \nBeautiful Road Co.,Ltd  မှ ယာ် \nမှတ်ပုံတင်စာအုပ် (ကမ-၃) ေပျာက် \nဆုံး၍  မိတ ထုတ်ေပးပါရန် ေလ ာက် \nထားလာပါသည်။ ကန့်ကွက်လိုပါက   \nခိုင်လုံေသာ အေထာက်အထားများ \nြဖင့် ေကာ်ြငာသည့်ရက်မှ    (၃၀)ရက် \nအတွင"
     },
     {
-      "source": "km",
-      "issue_date": "2026-12-28",
-      "page": 27,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
+      "source": "gnlm",
+      "issue_date": "2026-12-29",
+      "page": 6,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
       "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၆၊  ၂၀၂၆\nကန့်ကွက်ိုင်ပါေကာင်း အများသိေစရန် ေကညာြခင်း\nကန့်ကွက်ိုင်ပါေကာင်း အများသိေစရန် ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ ပန်းဘဲတန်းမိနယ်၊ (၁)ရပ်ကွက်၊ ၂၆-လမ်း၊ အမှတ်(၅၈)၊ \nတတိယထပ်/၄-လ ာ(တိုက်ဘက်သိုမျက်ှာမူလ င်-ယာဘက်)၊ အကျယ်အဝန်း (၁၂၁\n၂ ေပx \n၄၀ ေပ)ရှိ တိုက်ခန်းှင့် အကျိးခံစားခွင့်အရပ်ရပ်အားလုံးတိုသည် ဒါဝတ်မိုဟာမက် \nဘာဖာတီယား (ကွယ်လွန်) [၁၂/ပဘတ(ိုင်)၀၂၃၅၀၂]ပိုင်ဆိုင်ေသာ တိုက်"
-    },
-    {
-      "source": "km",
-      "issue_date": "2026-12-28",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5562",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၂၆၊  ၂၀၂၆\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nကန့်ကွက်ိုင်ေကာင်းေကာ်ြငာ\nသာေကတမိနယ်၊ ေြမတိုင်းရပ်ကွက်အမှတ်-၄/ေြမာက်၊ ေြမကွက် \nအမှတ်-၇၇/ခ၊ ဧရိယာ(၂၀x၆၀)ေပ၊ ေြမကွက်တည်ေနရာအမှတ်(၇၇/ခ)၊ မိမ \n(၁၄)လမ်း၊ ၄/ေြမာက်ရပ်ကွက်၊ သာေကတမိနယ်၊ ဦးလှတင်[၁၂/သကတ(ိုင်) \n၀၀၉၇၃၄]အမည်ေပါက် ှစ်(၆၀)ေြမငှားဂရန်ေြမအား အမည်ေပါက် ဦးလှတင် \n(ဖခင်)ှင့် ေဒ ေအးမိင်(မိခင်)တို ကွယ်လွန်သြဖင့် သမီးြဖစ်သူ ေဒ ြမင့်ြမင့်"
+      "excerpt": "6\n29  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nDEPUTY Command­\ner-in-Chief of Defence \nServices and Command­\ner-in-Chief (Army) Gener­\nal Kyaw Swa Lin, accom­\npanied by senior military \nofficers from the Office of \nthe Commander-in-Chief, \nthe Yangon Command \ncommander and officials, \ninspected agricultural \nand livestock operations \nat Shwe Pyi Agriculture \nand Liv"
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
+      "page": 12,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
+      "status": "needs_review",
+      "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n29  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nJAPAN'S industrial produc­\ntion rose 0.2 per cent in No­\nvember from the previous \nmonth, the first increase \nin two months, as robust \noverseas demand helped \nlift output of chipmaking \nequipment, government \ndata showed Monday.\nThe modest rebound \ncame after output shrank \nby a revised 1.4 per cent in \nOctober, acc"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-29",
+      "page": 14,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
+      "status": "needs_review",
+      "excerpt": "15\nwww.gnlm.com.mm\n29  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nSPORTS\nTHE fixtures for the sec­\nond round of the 2026-2027 \nGrand Royal M-League, \norganized under the su­\npervision of the Myan­\nmar Football Federation \nand Myanmar National \nLeague Committee with \nmajor sponsorship from \nGrand Royal, AYA Bank \nand AYA Pay, have been \nannounced, featuring \nseveral crucial title-race \nclashes"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2026-12-29",
       "page": 9,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5747",
       "status": "needs_review",
@@ -109,7 +157,7 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "page": 7,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
       "status": "needs_review",
@@ -117,19 +165,11 @@
     },
     {
       "source": "gnlm",
-      "issue_date": "2026-12-28",
+      "issue_date": "2026-12-29",
       "page": 8,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5745",
       "status": "needs_review",
       "excerpt": "BOOKRACK\n8\n9\nwww.gnlm.com.mm\n27   DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nPOEM\nIT is human nature to cling stub­\nbornly to the certainty of our own \nperspectives. So often, we fall \ninto the quiet pride of thinking, \n“In this house, I am the elder. I \nam the head of this household; \neverything I say and do is right.” \nYet, shouldn’t we pause from \ntime to time and gently question \nwhether t"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2026-12-28",
-      "page": 7,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5742",
-      "status": "needs_review",
-      "excerpt": "7\nwww.gnlm.com.mm\n26  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nFISHERIES Department \nunder the Ministry of Ag­\nriculture, Livestock and \nIrrigation will auction \nmachinery and equip­\nment seized from fishing \nand fish-transport vessels \nin nine lots on 13 January, \n2027, the tender commit­\ntee said.\nThe equipment, con­\nfiscated as public property \nby the department, will be \nsold o"
     }
   ],
   "errors": []
