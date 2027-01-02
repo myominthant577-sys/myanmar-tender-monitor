@@ -1,66 +1,66 @@
 {
-  "updated_at": "2027-01-01T08:55:50.773075+00:00",
+  "updated_at": "2027-01-02T08:31:41.116253+00:00",
   "issues": [
     {
       "source": "mal",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
+      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5983",
+      "pages": 32,
+      "status": "date_unverified"
+    },
+    {
+      "source": "mal",
+      "issue_date": "2027-01-02",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5979",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "mal",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5977",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "mal",
-      "issue_date": "2027-01-01",
-      "pdf_url": "https://www.moi.gov.mm/mal/file-download/download/public/5975",
+      "source": "km",
+      "issue_date": "2027-01-02",
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5584",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5582",
       "pages": 32,
       "status": "date_unverified"
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "pages": 32,
       "status": "date_unverified"
     },
     {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
-      "pages": 32,
+      "source": "gnlm",
+      "issue_date": "2027-01-02",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5762",
+      "pages": 15,
       "status": "date_unverified"
     },
     {
       "source": "gnlm",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5759",
+      "pages": 15,
+      "status": "date_unverified"
+    },
+    {
+      "source": "gnlm",
+      "issue_date": "2027-01-02",
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5756",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5752",
-      "pages": 15,
-      "status": "date_unverified"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
       "pages": 15,
       "status": "date_unverified"
     }
@@ -69,7 +69,15 @@
   "candidates": [
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
+      "page": 27,
+      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5584",
+      "status": "needs_review",
+      "excerpt": "ဇန်နဝါရီ   ၂၊  ၂၀၂၇\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည် \nမိနယ်၊ ထွန်တုံးရပ်ကွက်၊  အကွက် \nအမှတ် (ဖဖ-၂)၊  ဦးပိုင်အမှတ်(၁၇)၊ \n၅၂x၅၃ကား၊ ၁၁၀x၁၁၁လမ်းကား \nရှိ  ေတာဂရန်ေြမကွက်   အမည် \nေပါက်သူ ဦးေအာင်ကည်၏  (SP \nရရှိသူ  ေဒ သန်းေအး)ထံမှ မှတ်ပုံတင် \nအေရာင်းအဝယ်  စာချပ်အမှတ်  \n(၁၇၆၄/၂၀၂၆)ြဖင့်   ဝယ်ယူခဲ့သူ \nဦးကည်လှ     [၉/ဝတန(ိုင်) \n၀၁၇၈၀၃] က ေတာဂရန်စာချပ် \nှင့်အတူ  အမ တွဲအမှတ် (၄၂၃၉"
+    },
+    {
+      "source": "km",
+      "issue_date": "2027-01-02",
       "page": 19,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5582",
       "status": "needs_review",
@@ -77,7 +85,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 24,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5582",
       "status": "needs_review",
@@ -85,7 +93,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 25,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5582",
       "status": "needs_review",
@@ -93,7 +101,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5582",
       "status": "needs_review",
@@ -101,7 +109,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 20,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -109,7 +117,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 23,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -117,7 +125,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 26,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -125,7 +133,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 27,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -133,7 +141,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 28,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -141,7 +149,7 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 29,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
@@ -149,91 +157,27 @@
     },
     {
       "source": "km",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 30,
       "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5579",
       "status": "needs_review",
       "excerpt": "ဒီဇင်ဘာ   ၃၁၊  ၂၀၂၆\nပတ်စ်ပိုေပျာက်\nပတ်စ်ပိုေပျာက်\nက န်မ  သင်းသင်းြဖ [၁၂/\nတကန(ိုင်)၁၅၄၃၈၀]၏ ပတ်စ်ပို \nနံပါတ်(မမှတ်မိ)မှာ   ေပျာက်ဆုံး \nသွားပါသြဖင့်     ေတွရှိပါက \nအေကာင်းကားေပးပါရန်။ \n    ဖုန်း-၀၉-၆၉၁၆၇၁၁၅၇\nဖုန်း-၀၉-၆၉၁၆၇၁၁၅၇\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nကန့်ကွက်ိုင်ေကာင်း အများသိေစရန်ေကညာြခင်း\nရန်ကုန်တိုင်းေဒသကီး၊ မဂ  လာေတာင်ွန့်မိနယ်၊ ကန်/ေနာက်ရပ်ကွက်၊ ြမန်မာ့ဂုဏ်"
     },
     {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "page": 11,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
+      "source": "gnlm",
+      "issue_date": "2027-01-02",
+      "page": 8,
+      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5762",
       "status": "needs_review",
-      "excerpt": "ေနြပည်ေတာ်     ဒီဇင်ဘာ    ၂၉\nြမန်မာိုင်ငံ၏ ိုင်ငံြခားရင်းှီးြမပ်ှံမ ှင့် လူမ \nစီးပွားဘဝဖွံဖိးတိုးတက်မ ကို  ြမင့်တင်ရန်ှင့် ြမန်မာ \nိုင်ငံှင့်   တုတ်ိုင်ငံတိုအကား    စီးပွားေရးှင့် \nကုန်သွယ်ေရး ပူးေပါင်းေဆာင်ရွက်မ တိုကို ြမင့်တင် \nရန်အတွက် ေကျာက်ြဖအထူးစီးပွားေရးဇုန် ေရနက် \nဆိပ်ကမ်း စီမံကိန်းကို အေကာင်အထည်ေဖာ်ေဆာင် \nရွက်လျက်ရှိရာ ယေန့တွင် ြမန်မာ-တုတ် ှစ်ိုင်ငံ \nအကား ေကျ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "page": 21,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၃၀၊   ၂၀၂၆\nေကာ်ြငာစာ\nေကာ်ြငာစာ\nမ ေလးမိ၊ ချမ်းြမသာစည်မိနယ်၊ ကံသာယာရပ်ကွက်၊ အကွက်အမှတ်-\nဇဇ-၄၊ ဦးပိုင်အမှတ်- ၂၊  ၁၀၇လမ်း၊ ၅၈x၅၉လမ်းကားရှိ ေဒ ေအးရီ အမည်ေပါက် \nဂရန်ေြမကွက်အား၊ တရားလို ဦးေမာင်ေမာင်ေလး၊ ေဒ ွယ်ွယ်ေအးတိုက တရား \nပိင် ေဒ ေအးရီ အေပ      မှတ်ပုံတင်အေရာင်းအဝယ်စာချပ် ချပ်ေပးေစလိုမ ြဖင့် \nချမ်းြမသာစည်မိနယ်တရားုံးေတာ်၊ တရားမကီးမ အမှတ်(၁၇၃/၂၀၂၆)ြဖင့် \nတရားစွဲဆ"
-    },
-    {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "page": 25,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၃၀၊  ၂၀၂၆\n  \n  \n  \n  \n  \n  \n  \n  \n  \nလ ပ်စစ်ှင့်စွမ်းအင်ဝန်ကီးဌာန\nလ ပ်စစ်ှင့်စွမ်းအင်ဝန်ကီးဌာန\n(အိတ်ဖွင့်တင်ဒါေခ ယူြခင်း) \n(အိတ်ဖွင့်တင်ဒါေခ ယူြခင်း) \n(၃၈/၂၀၂၆-၂၀၂၇)\n(၃၈/၂၀၂၆-၂၀၂၇)\n၁။  \nြမန်မာ့ေရနံှင့်သဘာ၀ဓာတ်ေငွလုပ်ငန်းအတွက် ေအာက်ေဖာ်ြပပါ တည်ေဆာက်ေရးလုပ်ငန်းအား ြမန်မာကျပ်ေငွြဖင့် \nေဆာင်ရွက်လိုပါသည်-\n \nစ်  တင်ဒါအမှတ်   \nပစ ည်းအမျိးအမည်  \n \n \nမှတ်ချက်\nစ်  တင်ဒါအမှတ်   \nပစ ည်"
-    },
-    {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "page": 28,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ  ၃၀၊  ၂၀၂၆\nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်အစိုးရ\nြပည်ေထာင်စုသမ တြမန်မာိုင်ငံေတာ်အစိုးရ\nသိပ ံှင့်နည်းပညာဝန်ကီးဌာန\nသိပ ံှင့်နည်းပညာဝန်ကီးဌာန\nနည်းပညာ၊ သက်ေမွးပညာှင့်ေလ့ကျင့်ေရးဦးစီးဌာန\nနည်းပညာ၊ သက်ေမွးပညာှင့်ေလ့ကျင့်ေရးဦးစီးဌာန\nအစိုးရနည်းပညာေကာလိပ်/သိပ ံ/ေကျာင်းှင့် ဌာနများတွင် လစ်လပ်လျက်ရှိေသာ \nအစိုးရနည်းပညာေကာလိပ်/သိပ ံ/ေကျာင်းှင့် ဌာနများတွင် လစ်လပ်လျက်ရှိေသာ \nအမ ထမ်း(သင်"
-    },
-    {
-      "source": "km",
-      "issue_date": "2027-01-01",
-      "page": 29,
-      "pdf_url": "https://www.moi.gov.mm/km/file-download/download/public/5575",
-      "status": "needs_review",
-      "excerpt": "ဒီဇင်ဘာ   ၃၀၊   ၂၀၂၆\nတစ်ဦးတည်းြဖစ်ပါ \nတစ်ဦးတည်းြဖစ်ပါ \nေကာင်း\nေကာင်း\nရန်ကုန်တိုင်းေဒသကီး၊ \nဗိုလ်တေထာင်မိနယ်ေန \nမွယ်သဇင်ထူး၏ မှတ်ပုံတင် \nပါ ဖခင်အမည် ဦးေစာမှး \nပလယ်ထူးှင့် တက သိုလ်ဝင်\nစာေမးပွဲေအာင်လက်မှတ်ပါ \nဖခင်အမည် ဦးေစာမူးပလယ်ထူး \n[၁၂/အစန(ိုင်)၀၄၀၃၉၂]မှာ \nလူတစ်ဦးတည်းြဖစ်ပါေကာင်း။\nအများသိေစရန် ကန့်ကွက်ိုင်ေကာင်း\nအများသိေစရန် ကန့်ကွက်ိုင်ေကာင်း\nရန်ကုန်တိုင်းေဒသကီး၊ ဒဂုံမိသစ်(ေတာ"
+      "excerpt": "8\n9\nwww.gnlm.com.mm\n2   JANUARY  2027\nTHE GLOBAL NEW LIGHT OF MYANMAR\n​H\nave you ever wondered \nwhat your life would look \nlike if you unplugged \nfrom technology for one day? \nI’m an office administrator, and \nI spend most of my time in front \nof a computer. I was working on \nmy yearly report while I was in my \nvillage during my weekend off. I \nwanted to know what would hap­\npen to me, so I planne"
     },
     {
       "source": "gnlm",
-      "issue_date": "2027-01-01",
+      "issue_date": "2027-01-02",
       "page": 12,
       "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5756",
       "status": "needs_review",
       "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n31  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nAdvertise\nwith us/\nHotline:\n09255597511\nCLAIMS DAY NOTICE\nM.V FSL SINGAPORE VOY.NO. (262N)\nConsignees of cargo carried on M.V FSL \nSINGAPORE VOY.NO. (262N) are hereby notified that \nthe vessel will be arriving on 31-12-2026 and cargo will \nbe discharged into the premises of AWPT where it will lie \nat the consignee’s"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "page": 5,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5752",
-      "status": "needs_review",
-      "excerpt": "5\nwww.gnlm.com.mm\n30  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nNATIONAL\nTatmadaw Canning and Textile Factories \ninspected in Yangon\nGENERAL Kyaw Swa \nLin, Deputy Command­\ner-in-Chief of Defence \nServices and Command­\ner-in-Chief (Army), ac­\ncompanied by senior \nmilitary officers and the \nYangon Command com­\nmander, inspected two \nTatmadaw-run factories in \nYangon Region yesterday \nmorning."
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "page": 6,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
-      "status": "needs_review",
-      "excerpt": "6\n29  DECEMBER   2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nwww.gnlm.com.mm\nNATIONAL\nDEPUTY Command­\ner-in-Chief of Defence \nServices and Command­\ner-in-Chief (Army) Gener­\nal Kyaw Swa Lin, accom­\npanied by senior military \nofficers from the Office of \nthe Commander-in-Chief, \nthe Yangon Command \ncommander and officials, \ninspected agricultural \nand livestock operations \nat Shwe Pyi Agriculture \nand Liv"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "page": 12,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
-      "status": "needs_review",
-      "excerpt": "BIZ\nWORLD/AD\n13\nwww.gnlm.com.mm\n29  DECEMBER 2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nJAPAN'S industrial produc­\ntion rose 0.2 per cent in No­\nvember from the previous \nmonth, the first increase \nin two months, as robust \noverseas demand helped \nlift output of chipmaking \nequipment, government \ndata showed Monday.\nThe modest rebound \ncame after output shrank \nby a revised 1.4 per cent in \nOctober, acc"
-    },
-    {
-      "source": "gnlm",
-      "issue_date": "2027-01-01",
-      "page": 14,
-      "pdf_url": "https://www.moi.gov.mm/nlm/file-download/download/public/5750",
-      "status": "needs_review",
-      "excerpt": "15\nwww.gnlm.com.mm\n29  DECEMBER  2026\nTHE GLOBAL NEW LIGHT OF MYANMAR\nSPORTS\nTHE fixtures for the sec­\nond round of the 2026-2027 \nGrand Royal M-League, \norganized under the su­\npervision of the Myan­\nmar Football Federation \nand Myanmar National \nLeague Committee with \nmajor sponsorship from \nGrand Royal, AYA Bank \nand AYA Pay, have been \nannounced, featuring \nseveral crucial title-race \nclashes"
     }
   ],
   "errors": []
